@@ -1,0 +1,28 @@
+{
+  "title": "Arabic mental-health RAG evaluation: code and results",
+  "upload_type": "software",
+  "description": "Code, prompts, relevance grades and results accompanying the article \"Comparing Four Embedding Models for Arabic Mental-Health RAG: Retrieval Quality and Test Leakage\".",
+  "creators": [
+    {
+      "name": "Ghorbel, Hatem"
+    },
+    {
+      "name": "Ben Ayed, Hassan"
+    },
+    {
+      "name": "Benfredj, Ouissem"
+    },
+    {
+      "name": "Cheikhrouhou, Omar"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "Arabic",
+    "mental health",
+    "retrieval-augmented generation",
+    "embeddings",
+    "information retrieval"
+  ]
+}
