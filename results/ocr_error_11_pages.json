@@ -1,0 +1,161 @@
+{
+ "n_pages": 11,
+ "CER": 0.0859,
+ "CER_IC95": [
+  0.0632,
+  0.1141
+ ],
+ "WER": 0.2016,
+ "WER_IC95": [
+  0.1636,
+  0.248
+ ],
+ "caracteres_reference": 18061,
+ "mots_reference": 3055,
+ "pages_non_corrigees": [],
+ "pages": [
+  {
+   "id": "p01",
+   "fichier": "01 - الإكتئاب_المرض_والعلاج.pdf",
+   "source_index": "الإكتئاب_المرض_والعلاج.pdf",
+   "page": 73,
+   "n_pages": 288,
+   "n_chunks": 6,
+   "n_caracteres": 1166,
+   "err_c": 98,
+   "n_c": 1251,
+   "err_w": 25,
+   "n_w": 221
+  },
+  {
+   "id": "p02",
+   "fichier": "02 - الامراض_النفسية_الشائعة.pdf",
+   "source_index": "الامراض_النفسية_الشائعة.pdf",
+   "page": 17,
+   "n_pages": 122,
+   "n_chunks": 6,
+   "n_caracteres": 1266,
+   "err_c": 273,
+   "n_c": 1416,
+   "err_w": 83,
+   "n_w": 217
+  },
+  {
+   "id": "p03",
+   "fichier": "03 - التوتر النفسي.pdf",
+   "source_index": "التوتر النفسي.pdf",
+   "page": 99,
+   "n_pages": 219,
+   "n_chunks": 6,
+   "n_caracteres": 1141,
+   "err_c": 55,
+   "n_c": 1117,
+   "err_w": 35,
+   "n_w": 221
+  },
+  {
+   "id": "p04",
+   "fichier": "04 - الصحة النفسية والعلاج النفسي1.pdf",
+   "source_index": "الصحة النفسية والعلاج النفسي1.pdf",
+   "page": 91,
+   "n_pages": 290,
+   "n_chunks": 11,
+   "n_caracteres": 2216,
+   "err_c": 107,
+   "n_c": 2160,
+   "err_w": 61,
+   "n_w": 358
+  },
+  {
+   "id": "p05",
+   "fichier": "05 - الصحة النفسية والعلاج النفسي2.pdf",
+   "source_index": "الصحة النفسية والعلاج النفسي2.pdf",
+   "page": 87,
+   "n_pages": 298,
+   "n_chunks": 10,
+   "n_caracteres": 2083,
+   "err_c": 189,
+   "n_c": 2094,
+   "err_w": 58,
+   "n_w": 330
+  },
+  {
+   "id": "p06",
+   "fichier": "06 - الصحة النفسية والعلاج النفسي2_1.pdf",
+   "source_index": "الصحة النفسية والعلاج النفسي2_1.pdf",
+   "page": 32,
+   "n_pages": 149,
+   "n_chunks": 10,
+   "n_caracteres": 2061,
+   "err_c": 196,
+   "n_c": 2030,
+   "err_w": 74,
+   "n_w": 341
+  },
+  {
+   "id": "p07",
+   "fichier": "07 - الصحة النفسية والعلاج النفسي_22.pdf",
+   "source_index": "الصحة النفسية والعلاج النفسي_22.pdf",
+   "page": 109,
+   "n_pages": 149,
+   "n_chunks": 11,
+   "n_caracteres": 2293,
+   "err_c": 114,
+   "n_c": 2246,
+   "err_w": 53,
+   "n_w": 366
+  },
+  {
+   "id": "p08",
+   "fichier": "08 - العلاج ا لنفسي.pdf",
+   "source_index": "العلاج ا لنفسي.pdf",
+   "page": 51,
+   "n_pages": 243,
+   "n_chunks": 11,
+   "n_caracteres": 2234,
+   "err_c": 302,
+   "n_c": 2266,
+   "err_w": 110,
+   "n_w": 387
+  },
+  {
+   "id": "p09",
+   "fichier": "09 - العلاج النفسي بين الشرق والغرب.pdf",
+   "source_index": "العلاج النفسي بين الشرق والغرب  .pdf",
+   "page": 160,
+   "n_pages": 207,
+   "n_chunks": 8,
+   "n_caracteres": 1516,
+   "err_c": 73,
+   "n_c": 1543,
+   "err_w": 56,
+   "n_w": 284
+  },
+  {
+   "id": "p10",
+   "fichier": "10 - علم النفس المرضي والعلاج النفسي.pdf",
+   "source_index": "علم النفس المرضي والعلاج النفسي .pdf",
+   "page": 39,
+   "n_pages": 165,
+   "n_chunks": 6,
+   "n_caracteres": 1248,
+   "err_c": 78,
+   "n_c": 1230,
+   "err_w": 22,
+   "n_w": 199
+  },
+  {
+   "id": "p11",
+   "fichier": "11 - للعلاج النفسي الاسري المنظور النسقي الاتصالي.pdf",
+   "source_index": "للعلاج النفسي الاسري المنظور النسقي الاتصالي  .pdf",
+   "page": 348,
+   "n_pages": 459,
+   "n_chunks": 4,
+   "n_caracteres": 715,
+   "err_c": 66,
+   "n_c": 708,
+   "err_w": 39,
+   "n_w": 131
+  }
+ ]
+}

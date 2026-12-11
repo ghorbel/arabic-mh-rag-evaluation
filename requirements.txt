@@ -1,0 +1,34 @@
+# Python 3.10 ou 3.11 recommandé (torch-directml ne supporte pas 3.13)
+torch-directml          # installe automatiquement la version de torch compatible
+flask
+python-dotenv
+numpy<2
+scikit-learn
+scipy
+transformers
+sentence-transformers
+bert-score
+langchain-core
+langchain-chroma
+langchain-huggingface
+langchain-openai
+langchain-groq
+langchain-google-genai
+langchain-ollama
+arabic-reshaper
+python-bidi
+psutil
+rank_bm25
+lightgbm
+openpyxl
+python-docx
+markdown
+xhtml2pdf
+matplotlib
+
+# Indexing script (src/indexing/build_indices_v1.py) and OCR measurement
+pytesseract
+pdf2image
+stanza
+groq
+# System tools (not pip): Tesseract OCR with the Arabic language pack, Poppler

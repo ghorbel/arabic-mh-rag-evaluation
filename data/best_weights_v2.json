@@ -1,0 +1,63 @@
+{
+  "weights": {
+    "sim": 0.3333333333333333,
+    "cross": 0.3333333333333333,
+    "bert": 0.3333333333333333
+  },
+  "composite_score": 0.6443659887711208,
+  "n_validation_queries": 30,
+  "candidate_values": [
+    0.2,
+    0.3,
+    0.4
+  ],
+  "n_combinations_tested": 25,
+  "top_5": [
+    {
+      "weights": {
+        "sim": 0.3333333333333333,
+        "cross": 0.3333333333333333,
+        "bert": 0.3333333333333333
+      },
+      "avg_relevance": 0.6443659887711208,
+      "composite_score": 0.6443659887711208
+    },
+    {
+      "weights": {
+        "sim": 0.28571428571428575,
+        "cross": 0.28571428571428575,
+        "bert": 0.4285714285714286
+      },
+      "avg_relevance": 0.6443659887711208,
+      "composite_score": 0.6443659887711208
+    },
+    {
+      "weights": {
+        "sim": 0.25,
+        "cross": 0.25,
+        "bert": 0.5
+      },
+      "avg_relevance": 0.6443659887711208,
+      "composite_score": 0.6443659887711208
+    },
+    {
+      "weights": {
+        "sim": 0.28571428571428575,
+        "cross": 0.4285714285714286,
+        "bert": 0.28571428571428575
+      },
+      "avg_relevance": 0.6443659887711208,
+      "composite_score": 0.6443659887711208
+    },
+    {
+      "weights": {
+        "sim": 0.25,
+        "cross": 0.37499999999999994,
+        "bert": 0.37499999999999994
+      },
+      "avg_relevance": 0.6443659887711208,
+      "composite_score": 0.6443659887711208
+    }
+  ],
+  "note": "The weights were selected on a validation set via grid search."
+}

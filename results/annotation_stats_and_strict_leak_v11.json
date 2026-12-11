@@ -1,0 +1,174 @@
+{
+ "annotation": {
+  "chifaa": {
+   "fleiss": 0.665,
+   "fleiss_ci95": [
+    0.624,
+    0.701
+   ],
+   "weighted_kappa": 0.795,
+   "weighted_kappa_ci95": [
+    0.764,
+    0.821
+   ],
+   "exact": 0.814,
+   "exact_ci95": [
+    0.791,
+    0.836
+   ],
+   "disagreement": {
+    "0": 2573,
+    "1": 580,
+    "2": 6
+   },
+   "annotator1": {
+    "1": 948,
+    "0": 1854,
+    "2": 357
+   },
+   "annotator2": {
+    "1": 1006,
+    "0": 1827,
+    "2": 326
+   },
+   "lower_grade": {
+    "1": 842,
+    "0": 2056,
+    "2": 261
+   }
+  },
+  "pdf": {
+   "fleiss": 0.78,
+   "fleiss_ci95": [
+    0.747,
+    0.81
+   ],
+   "weighted_kappa": 0.867,
+   "weighted_kappa_ci95": [
+    0.844,
+    0.887
+   ],
+   "exact": 0.879,
+   "exact_ci95": [
+    0.858,
+    0.898
+   ],
+   "disagreement": {
+    "0": 3912,
+    "1": 534,
+    "2": 2
+   },
+   "annotator1": {
+    "0": 2528,
+    "1": 1341,
+    "2": 579
+   },
+   "annotator2": {
+    "0": 2706,
+    "1": 1403,
+    "2": 339
+   },
+   "lower_grade": {
+    "0": 2761,
+    "1": 1353,
+    "2": 334
+   }
+  }
+ },
+ "strict_leak": {
+  "reference": {
+   "BM25": 0.923,
+   "MiniLM-L12-v2 dense": 0.21,
+   "MiniLM-L12-v2 RRF": 0.574,
+   "mpnet-base-v2 dense": 0.393,
+   "mpnet-base-v2 RRF": 0.657,
+   "e5-large dense": 0.534,
+   "e5-large RRF": 0.725,
+   "AraBERT dense": 0.057,
+   "AraBERT RRF": 0.549
+  },
+  "title": {
+   "BM25": 0.848,
+   "MiniLM-L12-v2 dense": 0.229,
+   "MiniLM-L12-v2 RRF": 0.557,
+   "mpnet-base-v2 dense": 0.271,
+   "mpnet-base-v2 RRF": 0.592,
+   "e5-large dense": 0.361,
+   "e5-large RRF": 0.661,
+   "AraBERT dense": 0.047,
+   "AraBERT RRF": 0.52
+  },
+  "strict": {
+   "BM25": 0.842,
+   "MiniLM-L12-v2 dense": 0.228,
+   "MiniLM-L12-v2 RRF": 0.557,
+   "mpnet-base-v2 dense": 0.269,
+   "mpnet-base-v2 RRF": 0.592,
+   "e5-large dense": 0.352,
+   "e5-large RRF": 0.66,
+   "AraBERT dense": 0.047,
+   "AraBERT RRF": 0.517
+  },
+  "n_removed": {
+   "title": 105,
+   "strict": 131
+  },
+  "stats": {
+   "e5-large dense vs MiniLM-L12-v2 dense": {
+    "mean_diff": 0.12465096769230677,
+    "ci95": [
+     0.07145202743095858,
+     0.17797455266187945
+    ],
+    "wilcoxon_p": 4.433835766880802e-06,
+    "perm_p": 9.999000099990002e-05,
+    "n": 100,
+    "wilcoxon_p_holm": 8.867671533761604e-06
+   },
+   "e5-large dense vs mpnet-base-v2 dense": {
+    "mean_diff": 0.08276966500402291,
+    "ci95": [
+     0.03208522785944835,
+     0.1324452983622728
+    ],
+    "wilcoxon_p": 0.0019937967161162713,
+    "perm_p": 0.0017998200179982,
+    "n": 100,
+    "wilcoxon_p_holm": 0.0019937967161162713
+   },
+   "e5-large dense vs AraBERT dense": {
+    "mean_diff": 0.3050760497525991,
+    "ci95": [
+     0.25893215528442093,
+     0.35343651176988733
+    ],
+    "wilcoxon_p": 3.820554786764246e-15,
+    "perm_p": 9.999000099990002e-05,
+    "n": 100,
+    "wilcoxon_p_holm": 1.5282219147056983e-14
+   },
+   "BM25 vs e5-large RRF": {
+    "mean_diff": 0.18197521531058417,
+    "ci95": [
+     0.1412981657815611,
+     0.22342269058779382
+    ],
+    "wilcoxon_p": 2.1193986555559234e-11,
+    "perm_p": 9.999000099990002e-05,
+    "n": 100,
+    "wilcoxon_p_holm": 6.35819596666777e-11
+   },
+   "BM25 vs e5-large dense": {
+    "mean_diff": 0.4896949872075453,
+    "ci95": [
+     0.4332472725247864,
+     0.5459132127998054
+    ],
+    "wilcoxon_p": 1.2919288494421474e-17,
+    "perm_p": 9.999000099990002e-05,
+    "n": 100,
+    "wilcoxon_p_holm": 6.459644247210736e-17
+   }
+  }
+ }
+}

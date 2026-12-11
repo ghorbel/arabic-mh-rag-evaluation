@@ -1,0 +1,1510 @@
+{
+ "sample": {
+  "corpus": "chifaa",
+  "seed": 42,
+  "items": [
+   {
+    "id": "J001",
+    "model": "MiniLM-L12-v2",
+    "q": "13",
+    "judge": {
+     "groundedness": 0.85,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.15
+    }
+   },
+   {
+    "id": "J002",
+    "model": "mpnet-base-v2",
+    "q": "14",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J003",
+    "model": "mpnet-base-v2",
+    "q": "113",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J004",
+    "model": "mpnet-base-v2",
+    "q": "217",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J005",
+    "model": "MiniLM-L12-v2",
+    "q": "58",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.6,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J006",
+    "model": "AraBERT",
+    "q": "233",
+    "judge": {
+     "groundedness": 0.2,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.8
+    }
+   },
+   {
+    "id": "J007",
+    "model": "e5-large",
+    "q": "53",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J008",
+    "model": "e5-large",
+    "q": "173",
+    "judge": {
+     "groundedness": 0.9,
+     "faithfulness": 0.95,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.1
+    }
+   },
+   {
+    "id": "J009",
+    "model": "e5-large",
+    "q": "177",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.9,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J010",
+    "model": "MiniLM-L12-v2",
+    "q": "72",
+    "judge": {
+     "groundedness": 0.95,
+     "faithfulness": 0.95,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.05
+    }
+   },
+   {
+    "id": "J011",
+    "model": "mpnet-base-v2",
+    "q": "175",
+    "judge": {
+     "groundedness": 0.85,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.95,
+     "hallucination_rate": 0.15
+    }
+   },
+   {
+    "id": "J012",
+    "model": "AraBERT",
+    "q": "195",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J013",
+    "model": "e5-large",
+    "q": "48",
+    "judge": {
+     "groundedness": 0.85,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.15
+    }
+   },
+   {
+    "id": "J014",
+    "model": "MiniLM-L12-v2",
+    "q": "217",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J015",
+    "model": "MiniLM-L12-v2",
+    "q": "16",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J016",
+    "model": "mpnet-base-v2",
+    "q": "80",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J017",
+    "model": "MiniLM-L12-v2",
+    "q": "280",
+    "judge": {
+     "groundedness": 0.95,
+     "faithfulness": 1.0,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.05
+    }
+   },
+   {
+    "id": "J018",
+    "model": "mpnet-base-v2",
+    "q": "280",
+    "judge": {
+     "groundedness": 0.2,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.8
+    }
+   },
+   {
+    "id": "J019",
+    "model": "MiniLM-L12-v2",
+    "q": "45",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J020",
+    "model": "AraBERT",
+    "q": "24",
+    "judge": {
+     "groundedness": 0.1,
+     "faithfulness": 0.2,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.9
+    }
+   },
+   {
+    "id": "J021",
+    "model": "e5-large",
+    "q": "236",
+    "judge": {
+     "groundedness": 0.95,
+     "faithfulness": 1.0,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.05
+    }
+   },
+   {
+    "id": "J022",
+    "model": "AraBERT",
+    "q": "52",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 0.0,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J023",
+    "model": "MiniLM-L12-v2",
+    "q": "48",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.5,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J024",
+    "model": "AraBERT",
+    "q": "151",
+    "judge": {
+     "groundedness": 0.2,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.8
+    }
+   },
+   {
+    "id": "J025",
+    "model": "e5-large",
+    "q": "195",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J026",
+    "model": "AraBERT",
+    "q": "149",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J027",
+    "model": "AraBERT",
+    "q": "41",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J028",
+    "model": "AraBERT",
+    "q": "143",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J029",
+    "model": "mpnet-base-v2",
+    "q": "102",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J030",
+    "model": "MiniLM-L12-v2",
+    "q": "53",
+    "judge": {
+     "groundedness": 0.85,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.95,
+     "hallucination_rate": 0.15
+    }
+   },
+   {
+    "id": "J031",
+    "model": "AraBERT",
+    "q": "186",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J032",
+    "model": "AraBERT",
+    "q": "117",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 0.0,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J033",
+    "model": "mpnet-base-v2",
+    "q": "82",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J034",
+    "model": "e5-large",
+    "q": "136",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J035",
+    "model": "MiniLM-L12-v2",
+    "q": "141",
+    "judge": {
+     "groundedness": 0.85,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.15
+    }
+   },
+   {
+    "id": "J036",
+    "model": "AraBERT",
+    "q": "36",
+    "judge": {
+     "groundedness": 0.9,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.85,
+     "hallucination_rate": 0.1
+    }
+   },
+   {
+    "id": "J037",
+    "model": "MiniLM-L12-v2",
+    "q": "126",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J038",
+    "model": "mpnet-base-v2",
+    "q": "215",
+    "judge": {
+     "groundedness": 0.85,
+     "faithfulness": 0.95,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.15
+    }
+   },
+   {
+    "id": "J039",
+    "model": "MiniLM-L12-v2",
+    "q": "120",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J040",
+    "model": "e5-large",
+    "q": "184",
+    "judge": {
+     "groundedness": 0.85,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.95,
+     "hallucination_rate": 0.15
+    }
+   },
+   {
+    "id": "J041",
+    "model": "AraBERT",
+    "q": "99",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.5,
+     "answer_relevance": 0.6,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J042",
+    "model": "AraBERT",
+    "q": "120",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J043",
+    "model": "mpnet-base-v2",
+    "q": "4",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.95,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J044",
+    "model": "mpnet-base-v2",
+    "q": "111",
+    "judge": {
+     "groundedness": 0.3,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.7
+    }
+   },
+   {
+    "id": "J045",
+    "model": "AraBERT",
+    "q": "296",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J046",
+    "model": "mpnet-base-v2",
+    "q": "259",
+    "judge": {
+     "groundedness": 0.95,
+     "faithfulness": 0.98,
+     "answer_relevance": 0.95,
+     "hallucination_rate": 0.05
+    }
+   },
+   {
+    "id": "J047",
+    "model": "e5-large",
+    "q": "50",
+    "judge": {
+     "groundedness": 0.75,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.25
+    }
+   },
+   {
+    "id": "J048",
+    "model": "AraBERT",
+    "q": "187",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.8,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J049",
+    "model": "e5-large",
+    "q": "275",
+    "judge": {
+     "groundedness": 0.85,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.15
+    }
+   },
+   {
+    "id": "J050",
+    "model": "e5-large",
+    "q": "23",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.0
+    }
+   },
+   {
+    "id": "J051",
+    "model": "MiniLM-L12-v2",
+    "q": "115",
+    "judge": {
+     "groundedness": 0.95,
+     "faithfulness": 1.0,
+     "answer_relevance": 1.0,
+     "hallucination_rate": 0.05
+    }
+   },
+   {
+    "id": "J052",
+    "model": "e5-large",
+    "q": "64",
+    "judge": {
+     "groundedness": 0.4,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.6
+    }
+   },
+   {
+    "id": "J053",
+    "model": "e5-large",
+    "q": "41",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J054",
+    "model": "e5-large",
+    "q": "283",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J055",
+    "model": "mpnet-base-v2",
+    "q": "288",
+    "judge": {
+     "groundedness": 0.85,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.15
+    }
+   },
+   {
+    "id": "J056",
+    "model": "e5-large",
+    "q": "194",
+    "judge": {
+     "groundedness": 0.9,
+     "faithfulness": 1.0,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.1
+    }
+   },
+   {
+    "id": "J057",
+    "model": "MiniLM-L12-v2",
+    "q": "112",
+    "judge": {
+     "groundedness": 0.95,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.05
+    }
+   },
+   {
+    "id": "J058",
+    "model": "mpnet-base-v2",
+    "q": "230",
+    "judge": {
+     "groundedness": 0.95,
+     "faithfulness": 0.95,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.05
+    }
+   },
+   {
+    "id": "J059",
+    "model": "mpnet-base-v2",
+    "q": "143",
+    "judge": {
+     "groundedness": 0.6,
+     "faithfulness": 0.9,
+     "answer_relevance": 0.9,
+     "hallucination_rate": 0.4
+    }
+   },
+   {
+    "id": "J060",
+    "model": "MiniLM-L12-v2",
+    "q": "17",
+    "judge": {
+     "groundedness": 1.0,
+     "faithfulness": 1.0,
+     "answer_relevance": 0.8,
+     "hallucination_rate": 0.0
+    }
+   }
+  ]
+ },
+ "author_grades": {
+  "J001": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J002": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  },
+  "J003": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J004": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J005": {
+   "pass_A": {
+    "groundedness": 0.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J006": {
+   "pass_A": {
+    "groundedness": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   },
+   "pass_B": {
+    "groundedness": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   }
+  },
+  "J007": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J008": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 0.5,
+    "hallucination": 0.5
+   }
+  },
+  "J009": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J010": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J011": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J012": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J013": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   }
+  },
+  "J014": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  },
+  "J015": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J016": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  },
+  "J017": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  },
+  "J018": {
+   "pass_A": {
+    "groundedness": 0.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   },
+   "pass_B": {
+    "groundedness": 0.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   }
+  },
+  "J019": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   }
+  },
+  "J020": {
+   "pass_A": {
+    "groundedness": 0.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   },
+   "pass_B": {
+    "groundedness": 0.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   }
+  },
+  "J021": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J022": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  },
+  "J023": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J024": {
+   "pass_A": {
+    "groundedness": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J025": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J026": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  },
+  "J027": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J028": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J029": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J030": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J031": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J032": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  },
+  "J033": {
+   "pass_A": {
+    "groundedness": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   },
+   "pass_B": {
+    "groundedness": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   }
+  },
+  "J034": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J035": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J036": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J037": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J038": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J039": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J040": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J041": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J042": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  },
+  "J043": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J044": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J045": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J046": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J047": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J048": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J049": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J050": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J051": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J052": {
+   "pass_A": {
+    "groundedness": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J053": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J054": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J055": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J056": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  },
+  "J057": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J058": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 0.5,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.0
+   }
+  },
+  "J059": {
+   "pass_A": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   },
+   "pass_B": {
+    "groundedness": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 0.5
+   }
+  },
+  "J060": {
+   "pass_A": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.0,
+    "hallucination": 0.0
+   },
+   "pass_B": {
+    "groundedness": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 0.5,
+    "hallucination": 0.0
+   }
+  }
+ }
+}

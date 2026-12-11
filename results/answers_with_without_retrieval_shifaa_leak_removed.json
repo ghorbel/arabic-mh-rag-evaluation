@@ -1,0 +1,1802 @@
+{
+ "1": {
+  "question": "الميل إلى العزلة المصحوب بتشتت الفكر وعلاقة ذلك بالفصام",
+  "without_retrieval_bertscore_f1": 0.703,
+  "with_retrieval_bertscore_f1": 0.682,
+  "n_leaked_passages_excluded": 6
+ },
+ "2": {
+  "question": "توتر وقلق مع قولون عصبي أدى بي لاعتزال الناس!",
+  "without_retrieval_bertscore_f1": 0.682,
+  "with_retrieval_bertscore_f1": 0.69,
+  "n_leaked_passages_excluded": 2
+ },
+ "3": {
+  "question": "حالات الخفقان والتوتر الناتجة عن الرهاب الاجتماعي وكيفية علاجها",
+  "without_retrieval_bertscore_f1": 0.652,
+  "with_retrieval_bertscore_f1": 0.652,
+  "n_leaked_passages_excluded": 2
+ },
+ "4": {
+  "question": "تركت العادة السرية وصرت أشتكي الخوف من الموت والمستشفيات",
+  "without_retrieval_bertscore_f1": 0.695,
+  "with_retrieval_bertscore_f1": 0.71,
+  "n_leaked_passages_excluded": 4
+ },
+ "5": {
+  "question": "كيف أتخلص من الصمت؟",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.676,
+  "n_leaked_passages_excluded": 0
+ },
+ "6": {
+  "question": "أشعر عند الخروج أني سأصاب بشيء ما، فما مبرر هذا الخوف؟",
+  "without_retrieval_bertscore_f1": 0.686,
+  "with_retrieval_bertscore_f1": 0.677,
+  "n_leaked_passages_excluded": 2
+ },
+ "7": {
+  "question": "يعذبني وسواس الحمل بمجرد جلوسي في مكان جلوس أخي، أريد حلا",
+  "without_retrieval_bertscore_f1": 0.707,
+  "with_retrieval_bertscore_f1": 0.683,
+  "n_leaked_passages_excluded": 0
+ },
+ "8": {
+  "question": "نتف الشعر بسبب الحالة النفسية الشديدة",
+  "without_retrieval_bertscore_f1": 0.696,
+  "with_retrieval_bertscore_f1": 0.705,
+  "n_leaked_passages_excluded": 6
+ },
+ "9": {
+  "question": "هل عدم السلاسة في الكلام سببت ضعف الثقة؟ أم العكس؟",
+  "without_retrieval_bertscore_f1": 0.701,
+  "with_retrieval_bertscore_f1": 0.707,
+  "n_leaked_passages_excluded": 2
+ },
+ "10": {
+  "question": "أشعر بنفض في يدي ورجلي فجأة وتنميل في الأطراف.. ما سببها؟",
+  "without_retrieval_bertscore_f1": 0.69,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 3
+ },
+ "11": {
+  "question": "مخاوفي تلاحقني في كل تفاصيل حياتي.. ما الحل؟",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.66,
+  "n_leaked_passages_excluded": 4
+ },
+ "12": {
+  "question": "كراهية الدراسة وقلة الإنتاجية وتراجع التركيز والتفكير",
+  "without_retrieval_bertscore_f1": 0.668,
+  "with_retrieval_bertscore_f1": 0.662,
+  "n_leaked_passages_excluded": 2
+ },
+ "13": {
+  "question": "لدي شرود ذهني دائم وأعيش كالموتى.. ساعدوني",
+  "without_retrieval_bertscore_f1": 0.68,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 2
+ },
+ "14": {
+  "question": "القلق النفسي دمر حياتي!",
+  "without_retrieval_bertscore_f1": 0.672,
+  "with_retrieval_bertscore_f1": 0.664,
+  "n_leaked_passages_excluded": 0
+ },
+ "15": {
+  "question": "هل يتحول الوسواس القهري إلى مرض الفصام؟",
+  "without_retrieval_bertscore_f1": 0.706,
+  "with_retrieval_bertscore_f1": 0.676,
+  "n_leaked_passages_excluded": 2
+ },
+ "16": {
+  "question": "المعاناة من كثرة الوسوسة في الصلاة وكيفية التخلص منها",
+  "without_retrieval_bertscore_f1": 0.659,
+  "with_retrieval_bertscore_f1": 0.69,
+  "n_leaked_passages_excluded": 1
+ },
+ "17": {
+  "question": "أعاني من خوف ونوبات هلع، وأخاف من تناول الأدوية، ماذا أفعل؟",
+  "without_retrieval_bertscore_f1": 0.699,
+  "with_retrieval_bertscore_f1": 0.719,
+  "n_leaked_passages_excluded": 0
+ },
+ "18": {
+  "question": "أعاني من وسواس قهري في صورة أفكار وتخيلات.",
+  "without_retrieval_bertscore_f1": 0.689,
+  "with_retrieval_bertscore_f1": 0.704,
+  "n_leaked_passages_excluded": 3
+ },
+ "19": {
+  "question": "كيف أتخلص من خوفي من سيارات الأجرة؟",
+  "without_retrieval_bertscore_f1": 0.696,
+  "with_retrieval_bertscore_f1": 0.709,
+  "n_leaked_passages_excluded": 1
+ },
+ "20": {
+  "question": "ينتابني شعور بقرب أجلي.. هل هذا صحيح؟",
+  "without_retrieval_bertscore_f1": 0.7,
+  "with_retrieval_bertscore_f1": 0.7,
+  "n_leaked_passages_excluded": 2
+ },
+ "21": {
+  "question": "أعاني من عدم إدراك ما يحدث حولي وأشعر بعدم الاستقرار النفسي، ساعدوني.",
+  "without_retrieval_bertscore_f1": 0.657,
+  "with_retrieval_bertscore_f1": 0.656,
+  "n_leaked_passages_excluded": 1
+ },
+ "22": {
+  "question": "مصابة بالقلق الاجتماعي ولدي مقابلة شخصية..ماذا أفعل؟",
+  "without_retrieval_bertscore_f1": 0.696,
+  "with_retrieval_bertscore_f1": 0.692,
+  "n_leaked_passages_excluded": 8
+ },
+ "23": {
+  "question": "ما هي المدة المطلوبة للتخلص من آثار الأدوية النفسية؟",
+  "without_retrieval_bertscore_f1": 0.687,
+  "with_retrieval_bertscore_f1": 0.669,
+  "n_leaked_passages_excluded": 1
+ },
+ "24": {
+  "question": "أصبحت أذهب لدورة المياه كل ساعة ولا يخرج من البول إلا قليلا",
+  "without_retrieval_bertscore_f1": 0.696,
+  "with_retrieval_bertscore_f1": 0.703,
+  "n_leaked_passages_excluded": 1
+ },
+ "25": {
+  "question": "قلق شديد وبكاء وإرهاق ونتف لشعر الرأس",
+  "without_retrieval_bertscore_f1": 0.694,
+  "with_retrieval_bertscore_f1": 0.709,
+  "n_leaked_passages_excluded": 2
+ },
+ "26": {
+  "question": "أخاف من الموت وأربط كل شيء بالموت..فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.694,
+  "with_retrieval_bertscore_f1": 0.711,
+  "n_leaked_passages_excluded": 1
+ },
+ "27": {
+  "question": "الخوف من المرض جعلني أنعزل عمن حولي، فما علاج حالتي؟",
+  "without_retrieval_bertscore_f1": 0.706,
+  "with_retrieval_bertscore_f1": 0.698,
+  "n_leaked_passages_excluded": 4
+ },
+ "28": {
+  "question": "أشكو من الخوف الدائم من الموت، رغم أن الفحوصات سليمة، فما السبب؟",
+  "without_retrieval_bertscore_f1": 0.683,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 2
+ },
+ "29": {
+  "question": "أعاني من الوسواس وأكرر الشيء مرات كثيرة بسبب الشك",
+  "without_retrieval_bertscore_f1": 0.705,
+  "with_retrieval_bertscore_f1": 0.685,
+  "n_leaked_passages_excluded": 0
+ },
+ "30": {
+  "question": "ما سبب مشكلة نتف الشعر مع أكله والاستمتاع بذلك؟",
+  "without_retrieval_bertscore_f1": 0.675,
+  "with_retrieval_bertscore_f1": 0.678,
+  "n_leaked_passages_excluded": 6
+ },
+ "31": {
+  "question": "لدي خوف ورغب من الموت.. هل فعلا سأموت بعد 15يوما؟",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.681,
+  "n_leaked_passages_excluded": 1
+ },
+ "32": {
+  "question": "لم أتحسن باللسترال من الخوف الاجتماعي.. ما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.662,
+  "with_retrieval_bertscore_f1": 0.653,
+  "n_leaked_passages_excluded": 1
+ },
+ "33": {
+  "question": "كيف أتخلص من الأفكار الوهمية التي تراودني وأعيش حياة سعيدة؟",
+  "without_retrieval_bertscore_f1": 0.69,
+  "with_retrieval_bertscore_f1": 0.689,
+  "n_leaked_passages_excluded": 0
+ },
+ "34": {
+  "question": "بعد تركي للعلاج رجعت لي أعراض القلق والتوتر",
+  "without_retrieval_bertscore_f1": 0.696,
+  "with_retrieval_bertscore_f1": 0.702,
+  "n_leaked_passages_excluded": 0
+ },
+ "35": {
+  "question": "دائما أراقب الآخرين وأخشى التعامل مع الجنس الآخر، فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.701,
+  "with_retrieval_bertscore_f1": 0.717,
+  "n_leaked_passages_excluded": 3
+ },
+ "36": {
+  "question": "مخاوف ووساوس الموت حرمتني الراحة والنوم",
+  "without_retrieval_bertscore_f1": 0.702,
+  "with_retrieval_bertscore_f1": 0.702,
+  "n_leaked_passages_excluded": 1
+ },
+ "37": {
+  "question": "ثقل ودوار خفيف وثقل وتنميل في اللسان..أفيدوني",
+  "without_retrieval_bertscore_f1": 0.668,
+  "with_retrieval_bertscore_f1": 0.69,
+  "n_leaked_passages_excluded": 3
+ },
+ "38": {
+  "question": "أعاني من عدة أعراض نفسية وجسدية",
+  "without_retrieval_bertscore_f1": 0.675,
+  "with_retrieval_bertscore_f1": 0.69,
+  "n_leaked_passages_excluded": 4
+ },
+ "39": {
+  "question": "كيف أساعد صديقتي لتتجاوز أزمة وفاة أمها؟",
+  "without_retrieval_bertscore_f1": 0.706,
+  "with_retrieval_bertscore_f1": 0.707,
+  "n_leaked_passages_excluded": 3
+ },
+ "40": {
+  "question": "أعاني من عدة أعراض نفسوجسدية، أرجو تشخيص حالتي.",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.689,
+  "n_leaked_passages_excluded": 0
+ },
+ "41": {
+  "question": "أشعر بالخوف والقلق وضيق التنفس",
+  "without_retrieval_bertscore_f1": 0.673,
+  "with_retrieval_bertscore_f1": 0.687,
+  "n_leaked_passages_excluded": 1
+ },
+ "42": {
+  "question": "ينتابني خوف شديد من القيء أثناء الصلاة في المسجد.. هل حالتي تحتاج لدواء؟",
+  "without_retrieval_bertscore_f1": 0.691,
+  "with_retrieval_bertscore_f1": 0.672,
+  "n_leaked_passages_excluded": 2
+ },
+ "43": {
+  "question": "أعاني من ألم في الأذن وقلق وخوف وصداع وضيق تنفس، ولا أعرف حقيقة منشأ الأعراض.",
+  "without_retrieval_bertscore_f1": 0.694,
+  "with_retrieval_bertscore_f1": 0.68,
+  "n_leaked_passages_excluded": 1
+ },
+ "44": {
+  "question": "مشاكل الحلق وصعوبة البلع وعلاقة ذلك بالصحة النفسية",
+  "without_retrieval_bertscore_f1": 0.641,
+  "with_retrieval_bertscore_f1": 0.661,
+  "n_leaked_passages_excluded": 0
+ },
+ "45": {
+  "question": "لم أجد تفسيرا للألم الذي ينتابني في صدري، فما سببه؟",
+  "without_retrieval_bertscore_f1": 0.691,
+  "with_retrieval_bertscore_f1": 0.666,
+  "n_leaked_passages_excluded": 2
+ },
+ "46": {
+  "question": "أعاني من القولون العصبي، ولم تنفع الأدوية، فما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.7,
+  "with_retrieval_bertscore_f1": 0.708,
+  "n_leaked_passages_excluded": 1
+ },
+ "47": {
+  "question": "هل هناك بديل للسيروكسات لا يؤثر على العلاقة الزوجية والحمل؟",
+  "without_retrieval_bertscore_f1": 0.675,
+  "with_retrieval_bertscore_f1": 0.667,
+  "n_leaked_passages_excluded": 1
+ },
+ "48": {
+  "question": "أتناول دواء (اللسترال) دون استشارة الطبيب، فهل يمكنني العودة إليه من جديد؟",
+  "without_retrieval_bertscore_f1": 0.66,
+  "with_retrieval_bertscore_f1": 0.671,
+  "n_leaked_passages_excluded": 2
+ },
+ "49": {
+  "question": "لدي عدم ثقة بالنفس والآخرون يملون الحديث معي!",
+  "without_retrieval_bertscore_f1": 0.677,
+  "with_retrieval_bertscore_f1": 0.675,
+  "n_leaked_passages_excluded": 1
+ },
+ "50": {
+  "question": "كيفية التخلص من الرعشة وتسارع نبضات القلب",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.673,
+  "n_leaked_passages_excluded": 2
+ },
+ "51": {
+  "question": "أعاني من هلع وخوف عند قيادة السيارة خاصة عند الجسور والأنفاق!",
+  "without_retrieval_bertscore_f1": 0.687,
+  "with_retrieval_bertscore_f1": 0.67,
+  "n_leaked_passages_excluded": 4
+ },
+ "52": {
+  "question": "الخجل واحمرار الوجه عند التحدث مع الآخرين .. معاناة كيف أتخلص منها؟",
+  "without_retrieval_bertscore_f1": 0.666,
+  "with_retrieval_bertscore_f1": 0.676,
+  "n_leaked_passages_excluded": 1
+ },
+ "53": {
+  "question": "تراودني نوبات من الحزن والكآبة الشديدة، ما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.689,
+  "with_retrieval_bertscore_f1": 0.704,
+  "n_leaked_passages_excluded": 2
+ },
+ "54": {
+  "question": "أعاني من وساوس إيمانية، فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.655,
+  "with_retrieval_bertscore_f1": 0.682,
+  "n_leaked_passages_excluded": 3
+ },
+ "55": {
+  "question": "وساوسي أساءت بعلاقتي بجميع من حولي، فكيف أعيش حياة طبيعية؟",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.701,
+  "n_leaked_passages_excluded": 2
+ },
+ "56": {
+  "question": "هل ممارسة العادة السرية تسبب ضعف الثقة بالنفس؟",
+  "without_retrieval_bertscore_f1": 0.659,
+  "with_retrieval_bertscore_f1": 0.678,
+  "n_leaked_passages_excluded": 3
+ },
+ "57": {
+  "question": "تجاوزت مشاكلي النفسية ولكني ما زلت أعاني من التشنج",
+  "without_retrieval_bertscore_f1": 0.694,
+  "with_retrieval_bertscore_f1": 0.706,
+  "n_leaked_passages_excluded": 0
+ },
+ "58": {
+  "question": "العلاج المعرفي والدوائي لمرض الاكتئاب",
+  "without_retrieval_bertscore_f1": 0.689,
+  "with_retrieval_bertscore_f1": 0.716,
+  "n_leaked_passages_excluded": 2
+ },
+ "59": {
+  "question": "أعاني من الأمراض الجسدية بسبب حالتي النفسية، ما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.699,
+  "n_leaked_passages_excluded": 0
+ },
+ "60": {
+  "question": "أعاني من نوبات هلع وانقباض في القلب.. فما سببها؟",
+  "without_retrieval_bertscore_f1": 0.664,
+  "with_retrieval_bertscore_f1": 0.668,
+  "n_leaked_passages_excluded": 1
+ },
+ "61": {
+  "question": "يتوقف عقلي عند المواجهات ويرتعش جسدي، فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.692,
+  "with_retrieval_bertscore_f1": 0.699,
+  "n_leaked_passages_excluded": 1
+ },
+ "62": {
+  "question": "لدي وسواس مرض السكري.. كيف أتخلص منه؟",
+  "without_retrieval_bertscore_f1": 0.683,
+  "with_retrieval_bertscore_f1": 0.683,
+  "n_leaked_passages_excluded": 1
+ },
+ "63": {
+  "question": "أشعر بضيق ودوخة، وأخاف من الأمراض والموت، هل مرضي عضوي أم نفسي؟",
+  "without_retrieval_bertscore_f1": 0.705,
+  "with_retrieval_bertscore_f1": 0.709,
+  "n_leaked_passages_excluded": 2
+ },
+ "64": {
+  "question": "أخاف عند مواجهة الآخرين والتحدث إليهم؟",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.692,
+  "n_leaked_passages_excluded": 1
+ },
+ "65": {
+  "question": "تعبت كثيراً من الوسواس والشك، فهل علاجي يكون بالرقية أم بالأدوية؟",
+  "without_retrieval_bertscore_f1": 0.694,
+  "with_retrieval_bertscore_f1": 0.683,
+  "n_leaked_passages_excluded": 0
+ },
+ "66": {
+  "question": "الخوف من الأمراض نتيجة أي إصابات أو آلام طارئة في الجسم",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.664,
+  "n_leaked_passages_excluded": 0
+ },
+ "67": {
+  "question": "أختي مصابة بالاكتئاب ولا تستجيب للنصح.. ساعدونا",
+  "without_retrieval_bertscore_f1": 0.712,
+  "with_retrieval_bertscore_f1": 0.705,
+  "n_leaked_passages_excluded": 1
+ },
+ "68": {
+  "question": "نوبات خوف وفزع من الموت وعدم قدرة على النوم وإرهاق عام",
+  "without_retrieval_bertscore_f1": 0.698,
+  "with_retrieval_bertscore_f1": 0.644,
+  "n_leaked_passages_excluded": 0
+ },
+ "69": {
+  "question": "المزاج الاكتئابي دفعني لحالات نفسية متعددة",
+  "without_retrieval_bertscore_f1": 0.692,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 2
+ },
+ "70": {
+  "question": "لوم النفس وتأنيبها على أقل موقف",
+  "without_retrieval_bertscore_f1": 0.701,
+  "with_retrieval_bertscore_f1": 0.691,
+  "n_leaked_passages_excluded": 0
+ },
+ "71": {
+  "question": "الخوف من حضور الاجتماعات وعدم القدرة على إبداء الرأي",
+  "without_retrieval_bertscore_f1": 0.679,
+  "with_retrieval_bertscore_f1": 0.649,
+  "n_leaked_passages_excluded": 0
+ },
+ "72": {
+  "question": "أحس بالخوف وألم في بطني وإسهال عندما أحضر محاضرات الجامعة.. أريد علاجًا",
+  "without_retrieval_bertscore_f1": 0.676,
+  "with_retrieval_bertscore_f1": 0.674,
+  "n_leaked_passages_excluded": 2
+ },
+ "73": {
+  "question": "ابتلاني الله بقلق دائم لا أدري ما سببه!",
+  "without_retrieval_bertscore_f1": 0.686,
+  "with_retrieval_bertscore_f1": 0.709,
+  "n_leaked_passages_excluded": 0
+ },
+ "74": {
+  "question": "معاناة أخي مع الخجل والخوف والهروب من المسؤولية.",
+  "without_retrieval_bertscore_f1": 0.707,
+  "with_retrieval_bertscore_f1": 0.669,
+  "n_leaked_passages_excluded": 0
+ },
+ "75": {
+  "question": "الاكتئاب والقلق وما يصاحبه من أعراض نفسية وعضوية وكيفية علاجه",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.686,
+  "n_leaked_passages_excluded": 1
+ },
+ "76": {
+  "question": "أعاني منذ الطفولة من عدم التركيز والنسيان والخمول وضعف الشخصية، فبماذا تنصحونني؟",
+  "without_retrieval_bertscore_f1": 0.683,
+  "with_retrieval_bertscore_f1": 0.658,
+  "n_leaked_passages_excluded": 0
+ },
+ "77": {
+  "question": "أعاني من التفكير بالماضي السلبي والخيال الكثير.. أين الخلاص؟",
+  "without_retrieval_bertscore_f1": 0.697,
+  "with_retrieval_bertscore_f1": 0.672,
+  "n_leaked_passages_excluded": 4
+ },
+ "78": {
+  "question": "لدي خوف وتوهم بأني مصاب بمرض خطير.. كيف أتخلص منه؟",
+  "without_retrieval_bertscore_f1": 0.663,
+  "with_retrieval_bertscore_f1": 0.673,
+  "n_leaked_passages_excluded": 3
+ },
+ "79": {
+  "question": "الدوخة لا تفارقني، هل للقلق سبب في ذلك؟",
+  "without_retrieval_bertscore_f1": 0.678,
+  "with_retrieval_bertscore_f1": 0.652,
+  "n_leaked_passages_excluded": 2
+ },
+ "80": {
+  "question": "تعبت من التفكير بالموت والوساوس، فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.691,
+  "with_retrieval_bertscore_f1": 0.677,
+  "n_leaked_passages_excluded": 1
+ },
+ "81": {
+  "question": "أخاف من الإيدز والحسد وأعاني من وسواس الأمراض!",
+  "without_retrieval_bertscore_f1": 0.69,
+  "with_retrieval_bertscore_f1": 0.711,
+  "n_leaked_passages_excluded": 1
+ },
+ "82": {
+  "question": "العصبية الزائدة.. أضرارها على الشخص وعلاجها",
+  "without_retrieval_bertscore_f1": 0.691,
+  "with_retrieval_bertscore_f1": 0.662,
+  "n_leaked_passages_excluded": 3
+ },
+ "83": {
+  "question": "الشعور بآلام في البطن ومنطقة الصدر نتيجة القلق النفسي المتواصل وكيفية التغلب عليه",
+  "without_retrieval_bertscore_f1": 0.68,
+  "with_retrieval_bertscore_f1": 0.702,
+  "n_leaked_passages_excluded": 1
+ },
+ "84": {
+  "question": "التفكير الدائم بالموت أفقدني لذة الحياة!",
+  "without_retrieval_bertscore_f1": 0.673,
+  "with_retrieval_bertscore_f1": 0.678,
+  "n_leaked_passages_excluded": 0
+ },
+ "85": {
+  "question": "خطبني شاب طيب، لكنه مصاب باضطراب ثنائي القطب، فهل أقبل به؟",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.691,
+  "n_leaked_passages_excluded": 2
+ },
+ "86": {
+  "question": "أريد دواء مخففا للقلق ومزيلا للخوف من ركوب الطائرة",
+  "without_retrieval_bertscore_f1": 0.673,
+  "with_retrieval_bertscore_f1": 0.644,
+  "n_leaked_passages_excluded": 4
+ },
+ "87": {
+  "question": "بعد رؤيتي لطالب أصيب بصرع صرت أخاف أن تصيبني نفس الحالة",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 1
+ },
+ "88": {
+  "question": "الهلع والرهاب وأثر ذلك على القلب",
+  "without_retrieval_bertscore_f1": 0.69,
+  "with_retrieval_bertscore_f1": 0.709,
+  "n_leaked_passages_excluded": 1
+ },
+ "89": {
+  "question": "الاكتئاب الذي أصابني هل هو بسبب القلق، أم بسبب تركي الالبروزولام؟",
+  "without_retrieval_bertscore_f1": 0.698,
+  "with_retrieval_bertscore_f1": 0.668,
+  "n_leaked_passages_excluded": 1
+ },
+ "90": {
+  "question": "وساوس تأتي بعد ارتكاب الذنوب وتسبب الكسل والإحباط",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.699,
+  "n_leaked_passages_excluded": 1
+ },
+ "91": {
+  "question": "عقار الإندرال وأثره في علاج نوبات الهلع وهل يؤثر على الحامل؟",
+  "without_retrieval_bertscore_f1": 0.695,
+  "with_retrieval_bertscore_f1": 0.711,
+  "n_leaked_passages_excluded": 2
+ },
+ "92": {
+  "question": "الوسوسة الشديدة أثناء أداء الصلاة وكيفية علاجها",
+  "without_retrieval_bertscore_f1": 0.682,
+  "with_retrieval_bertscore_f1": 0.7,
+  "n_leaked_passages_excluded": 1
+ },
+ "93": {
+  "question": "لدي مخاوف اجتماعية وقلق واكتئاب وقليل من الوسواس",
+  "without_retrieval_bertscore_f1": 0.698,
+  "with_retrieval_bertscore_f1": 0.71,
+  "n_leaked_passages_excluded": 1
+ },
+ "94": {
+  "question": "مررت بمراحل مختلفة من القلق والخوف وتناولت لها علاجات، فهل ستؤثر علي؟",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.712,
+  "n_leaked_passages_excluded": 0
+ },
+ "95": {
+  "question": "تركت المدرسة بسبب احمرار وجهي وتسارع دقات قلبي.. ساعدوني",
+  "without_retrieval_bertscore_f1": 0.683,
+  "with_retrieval_bertscore_f1": 0.697,
+  "n_leaked_passages_excluded": 6
+ },
+ "96": {
+  "question": "نحافتي سبب كآبتي وانعزالي عن الناس.. كيف أزيد وزني؟",
+  "without_retrieval_bertscore_f1": 0.713,
+  "with_retrieval_bertscore_f1": 0.695,
+  "n_leaked_passages_excluded": 2
+ },
+ "97": {
+  "question": "صعوبة في النوم عند تغير المكان، أو أن أحدًا سينام معي في نفس المكان.",
+  "without_retrieval_bertscore_f1": 0.696,
+  "with_retrieval_bertscore_f1": 0.708,
+  "n_leaked_passages_excluded": 0
+ },
+ "98": {
+  "question": "أعاني من القولون العصبي والاكتئاب.. فما هو أحسن علاج لحالتي؟",
+  "without_retrieval_bertscore_f1": 0.635,
+  "with_retrieval_bertscore_f1": 0.652,
+  "n_leaked_passages_excluded": 1
+ },
+ "99": {
+  "question": "أعاني من سماعي لأصوات طنين وهلع وتوتر.",
+  "without_retrieval_bertscore_f1": 0.7,
+  "with_retrieval_bertscore_f1": 0.68,
+  "n_leaked_passages_excluded": 0
+ },
+ "100": {
+  "question": "علاج الوساوس السمعية الخاطئة",
+  "without_retrieval_bertscore_f1": 0.665,
+  "with_retrieval_bertscore_f1": 0.672,
+  "n_leaked_passages_excluded": 0
+ },
+ "101": {
+  "question": "أعاني من أعراض الرهاب ونتف الشعر، فهل دواء زولفت علاج مضمون؟",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.667,
+  "n_leaked_passages_excluded": 2
+ },
+ "102": {
+  "question": "بعد الشفاء من الوسواس القهري وجدت نفسي إنسانا مختلفا.. لم أعد أعرف نفسي",
+  "without_retrieval_bertscore_f1": 0.686,
+  "with_retrieval_bertscore_f1": 0.702,
+  "n_leaked_passages_excluded": 1
+ },
+ "103": {
+  "question": "خجلي وخوفي يمنعاني من الاختلاط وتكوين الصداقات ... أفيدوني",
+  "without_retrieval_bertscore_f1": 0.678,
+  "with_retrieval_bertscore_f1": 0.654,
+  "n_leaked_passages_excluded": 2
+ },
+ "104": {
+  "question": "خفقان ودقات قوية في القلب على ماذا تدل؟",
+  "without_retrieval_bertscore_f1": 0.684,
+  "with_retrieval_bertscore_f1": 0.701,
+  "n_leaked_passages_excluded": 1
+ },
+ "105": {
+  "question": "كيف أتعالج من الأرق المزمن؟",
+  "without_retrieval_bertscore_f1": 0.702,
+  "with_retrieval_bertscore_f1": 0.705,
+  "n_leaked_passages_excluded": 1
+ },
+ "106": {
+  "question": "مترددة في الزواج بسبب وساوسي الفكرية، فما رأيكم؟",
+  "without_retrieval_bertscore_f1": 0.692,
+  "with_retrieval_bertscore_f1": 0.711,
+  "n_leaked_passages_excluded": 0
+ },
+ "107": {
+  "question": "أقلق لأتفه الأمور.. فهل القلق يسبب ارتفاعا في ضغط الدم؟",
+  "without_retrieval_bertscore_f1": 0.656,
+  "with_retrieval_bertscore_f1": 0.664,
+  "n_leaked_passages_excluded": 1
+ },
+ "108": {
+  "question": "أنا في بداية زواجي وأتناول السيبرالكس للقلق.. ما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.682,
+  "with_retrieval_bertscore_f1": 0.663,
+  "n_leaked_passages_excluded": 1
+ },
+ "109": {
+  "question": "أعاني من رهاب اجتماعي وخوف من المستقبل.",
+  "without_retrieval_bertscore_f1": 0.633,
+  "with_retrieval_bertscore_f1": 0.642,
+  "n_leaked_passages_excluded": 0
+ },
+ "110": {
+  "question": "تصل دقات القلب بين 45 و80 عند الراحة.. هل هذا طبيعي؟",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.696,
+  "n_leaked_passages_excluded": 6
+ },
+ "111": {
+  "question": "الاكتئاب والوساوس .. الأسباب والعلاج",
+  "without_retrieval_bertscore_f1": 0.676,
+  "with_retrieval_bertscore_f1": 0.695,
+  "n_leaked_passages_excluded": 1
+ },
+ "112": {
+  "question": "أعاني من التلعثم بالنطق، ما العلاج؟",
+  "without_retrieval_bertscore_f1": 0.691,
+  "with_retrieval_bertscore_f1": 0.708,
+  "n_leaked_passages_excluded": 2
+ },
+ "113": {
+  "question": "ما العلاج السلوكي المفيد بعد إيقاف أدوية الوسواس والأفكار القهرية؟",
+  "without_retrieval_bertscore_f1": 0.68,
+  "with_retrieval_bertscore_f1": 0.656,
+  "n_leaked_passages_excluded": 1
+ },
+ "114": {
+  "question": "كيف أتخلص من الخوف والخجل عند الحديث مع الأسرة والأصدقاء؟",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.699,
+  "n_leaked_passages_excluded": 1
+ },
+ "115": {
+  "question": "القلق والتوتر وارتفاع نبضات القلب أفقدني لذة النوم",
+  "without_retrieval_bertscore_f1": 0.665,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 1
+ },
+ "116": {
+  "question": "منذ فترة ينتابني انقباض وخوف غير طبيعي",
+  "without_retrieval_bertscore_f1": 0.675,
+  "with_retrieval_bertscore_f1": 0.66,
+  "n_leaked_passages_excluded": 1
+ },
+ "117": {
+  "question": "تأزمت نفسيا منذ معرفتي بأني حامل!",
+  "without_retrieval_bertscore_f1": 0.656,
+  "with_retrieval_bertscore_f1": 0.633,
+  "n_leaked_passages_excluded": 0
+ },
+ "118": {
+  "question": "قلق وتفكير دائم يؤرق نومي.. ما هو الحل؟",
+  "without_retrieval_bertscore_f1": 0.672,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 3
+ },
+ "119": {
+  "question": "تقلبات وتغيرات المزاج لمدة طويلة..والنصائح السلوكية لها",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.699,
+  "n_leaked_passages_excluded": 4
+ },
+ "120": {
+  "question": "كيف أتخلص من الرهبة والخوف من المقابلات الشخصية؟",
+  "without_retrieval_bertscore_f1": 0.692,
+  "with_retrieval_bertscore_f1": 0.698,
+  "n_leaked_passages_excluded": 3
+ },
+ "121": {
+  "question": "مشكلتي أني لا أملك مهارة ربط علاقات مع الناس، فماذا أفعل؟",
+  "without_retrieval_bertscore_f1": 0.67,
+  "with_retrieval_bertscore_f1": 0.673,
+  "n_leaked_passages_excluded": 1
+ },
+ "122": {
+  "question": "هل استخدام دواء بروزاك لعلاج الوساوس جائز شرعا؟",
+  "without_retrieval_bertscore_f1": 0.637,
+  "with_retrieval_bertscore_f1": 0.666,
+  "n_leaked_passages_excluded": 0
+ },
+ "123": {
+  "question": "كلما عزمت أن أبدأ حياتي بقوة أصاب بوساوس تضعف عزيمتي.. أريد حلولا مفيدة",
+  "without_retrieval_bertscore_f1": 0.705,
+  "with_retrieval_bertscore_f1": 0.713,
+  "n_leaked_passages_excluded": 1
+ },
+ "124": {
+  "question": "أعاني من الوسوسة في الهبة لي، هل تحل لي أم لا؟",
+  "without_retrieval_bertscore_f1": 0.673,
+  "with_retrieval_bertscore_f1": 0.72,
+  "n_leaked_passages_excluded": 3
+ },
+ "125": {
+  "question": "رعشة وآلام حادة في الرأس مع التزام الصمت وحب الانفراد",
+  "without_retrieval_bertscore_f1": 0.64,
+  "with_retrieval_bertscore_f1": 0.659,
+  "n_leaked_passages_excluded": 0
+ },
+ "126": {
+  "question": "بعد حريق بسيط أصابتني المخاوف فكيف الخلاص؟",
+  "without_retrieval_bertscore_f1": 0.677,
+  "with_retrieval_bertscore_f1": 0.687,
+  "n_leaked_passages_excluded": 0
+ },
+ "127": {
+  "question": "لدي مشاكل نفسية كثيرة وقد تحسنت مع الدواء وأهلي يرفضون أن أتناوله",
+  "without_retrieval_bertscore_f1": 0.696,
+  "with_retrieval_bertscore_f1": 0.706,
+  "n_leaked_passages_excluded": 1
+ },
+ "128": {
+  "question": "أصبحت دائم التفكير بالأمراض وأحس أني سأموت.. ساعدوني",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.689,
+  "n_leaked_passages_excluded": 0
+ },
+ "129": {
+  "question": "أنا مصاب بالرهاب الاجتماعي منذ الطفولة، أرجوكم ساعدوني",
+  "without_retrieval_bertscore_f1": 0.68,
+  "with_retrieval_bertscore_f1": 0.668,
+  "n_leaked_passages_excluded": 1
+ },
+ "130": {
+  "question": "أصبحت ضعيفة ومنطوية بسبب ألم القلب.",
+  "without_retrieval_bertscore_f1": 0.68,
+  "with_retrieval_bertscore_f1": 0.681,
+  "n_leaked_passages_excluded": 0
+ },
+ "131": {
+  "question": "مع تأكيد الأطباء بعدم وجود أي مرض لكني ما زلت خائفا!",
+  "without_retrieval_bertscore_f1": 0.688,
+  "with_retrieval_bertscore_f1": 0.7,
+  "n_leaked_passages_excluded": 0
+ },
+ "132": {
+  "question": "عندما أجتمع مع أشخاص ويحين دوري للكلام أرتبك، ويحمر وجهي، فما توجيهكم؟",
+  "without_retrieval_bertscore_f1": 0.667,
+  "with_retrieval_bertscore_f1": 0.677,
+  "n_leaked_passages_excluded": 1
+ },
+ "133": {
+  "question": "كيف أتخلص من حب الجاه وتعظيم الناس لي؟",
+  "without_retrieval_bertscore_f1": 0.689,
+  "with_retrieval_bertscore_f1": 0.704,
+  "n_leaked_passages_excluded": 1
+ },
+ "134": {
+  "question": "إمكانية وسهولة علاج الاكتئاب في وجود العزيمة وإرادة التغيير",
+  "without_retrieval_bertscore_f1": 0.705,
+  "with_retrieval_bertscore_f1": 0.71,
+  "n_leaked_passages_excluded": 0
+ },
+ "135": {
+  "question": "توفي قريبي وأسمع صوته كأنه حي.. ما هذه الظاهرة؟",
+  "without_retrieval_bertscore_f1": 0.64,
+  "with_retrieval_bertscore_f1": 0.667,
+  "n_leaked_passages_excluded": 2
+ },
+ "136": {
+  "question": "تنتابني أفكار غير عقلانية تجعلني أشك بمن حولي، فكيف أتخلص من ذلك؟",
+  "without_retrieval_bertscore_f1": 0.638,
+  "with_retrieval_bertscore_f1": 0.647,
+  "n_leaked_passages_excluded": 2
+ },
+ "137": {
+  "question": "الشعور بضعف الشخصية ووسائل بنائها",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.702,
+  "n_leaked_passages_excluded": 0
+ },
+ "138": {
+  "question": "لدي رهاب اجتماعي وأفكر في الانتحار بسببه!",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.688,
+  "n_leaked_passages_excluded": 4
+ },
+ "139": {
+  "question": "أعاني من الخوف والرهاب ورغم استخدام العلاج فالمعاناة مستمرة! ما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.663,
+  "with_retrieval_bertscore_f1": 0.684,
+  "n_leaked_passages_excluded": 1
+ },
+ "140": {
+  "question": "تعاطيت الحشيش، وما زلت أعاني من صدماته.",
+  "without_retrieval_bertscore_f1": 0.696,
+  "with_retrieval_bertscore_f1": 0.707,
+  "n_leaked_passages_excluded": 1
+ },
+ "141": {
+  "question": "حالتي النفسية سيئة بسبب الأعراض الجسدية التي كدرت حياتي!",
+  "without_retrieval_bertscore_f1": 0.709,
+  "with_retrieval_bertscore_f1": 0.711,
+  "n_leaked_passages_excluded": 1
+ },
+ "142": {
+  "question": "أعاني من عدم التركيز في أعمالي، وأقع في أخطاء كثيرة. فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.668,
+  "with_retrieval_bertscore_f1": 0.676,
+  "n_leaked_passages_excluded": 1
+ },
+ "143": {
+  "question": "علاجات ضعف التركيز والتردد وأثرها على القدرة الجنسية",
+  "without_retrieval_bertscore_f1": 0.675,
+  "with_retrieval_bertscore_f1": 0.685,
+  "n_leaked_passages_excluded": 0
+ },
+ "144": {
+  "question": "القلق النفسي وما يرافقه من الخوف من النوم في الظلام وغيره",
+  "without_retrieval_bertscore_f1": 0.686,
+  "with_retrieval_bertscore_f1": 0.67,
+  "n_leaked_passages_excluded": 3
+ },
+ "145": {
+  "question": "أشعر بقلق وتوتر وخوف عند الامتحان، فهل ما أعاني منه مرض نفسي؟",
+  "without_retrieval_bertscore_f1": 0.67,
+  "with_retrieval_bertscore_f1": 0.67,
+  "n_leaked_passages_excluded": 1
+ },
+ "146": {
+  "question": "كيف أتخلص من انطوائيتي؟ وهل سيفيدني البروزاك؟",
+  "without_retrieval_bertscore_f1": 0.692,
+  "with_retrieval_bertscore_f1": 0.684,
+  "n_leaked_passages_excluded": 4
+ },
+ "147": {
+  "question": "المشاعر السلبية تغزوني منذ أن بدأت أفكر بمشروعي الخاص، فما رأيكم؟",
+  "without_retrieval_bertscore_f1": 0.667,
+  "with_retrieval_bertscore_f1": 0.692,
+  "n_leaked_passages_excluded": 0
+ },
+ "148": {
+  "question": "قريبتي تشعر بالخوف الشديد وتنسى الأحداث!",
+  "without_retrieval_bertscore_f1": 0.672,
+  "with_retrieval_bertscore_f1": 0.687,
+  "n_leaked_passages_excluded": 0
+ },
+ "149": {
+  "question": "أعاني من قوة ضربات القلب لدرجة سماعها، فما علاج ذلك؟",
+  "without_retrieval_bertscore_f1": 0.717,
+  "with_retrieval_bertscore_f1": 0.716,
+  "n_leaked_passages_excluded": 2
+ },
+ "150": {
+  "question": "كيفية التغلب على مشاعر الخوف من الكلاب",
+  "without_retrieval_bertscore_f1": 0.689,
+  "with_retrieval_bertscore_f1": 0.693,
+  "n_leaked_passages_excluded": 2
+ },
+ "151": {
+  "question": "أصابتني نوبة هلع وأعراض جسدية مختلفة، أفيدوني",
+  "without_retrieval_bertscore_f1": 0.676,
+  "with_retrieval_bertscore_f1": 0.672,
+  "n_leaked_passages_excluded": 1
+ },
+ "152": {
+  "question": "قلق واكتئاب وقلة تركيز وشعور بعدم النجاح وتلعثم ورهاب",
+  "without_retrieval_bertscore_f1": 0.653,
+  "with_retrieval_bertscore_f1": 0.663,
+  "n_leaked_passages_excluded": 1
+ },
+ "153": {
+  "question": "أعاني من الوسواس القهري الشديد، ما العلاج؟",
+  "without_retrieval_bertscore_f1": 0.677,
+  "with_retrieval_bertscore_f1": 0.685,
+  "n_leaked_passages_excluded": 1
+ },
+ "154": {
+  "question": "طموحاتي خيالية وحياتي تعيسة وأحب ذاتي كثيرا فما العلاج؟",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.69,
+  "n_leaked_passages_excluded": 1
+ },
+ "155": {
+  "question": "أعاني من قلق وخوف وتوتر أثر على علاقاتي العائلية والاجتماعية",
+  "without_retrieval_bertscore_f1": 0.695,
+  "with_retrieval_bertscore_f1": 0.704,
+  "n_leaked_passages_excluded": 1
+ },
+ "156": {
+  "question": "هل تكفي قراءة الشيخ علي لعلاج القلق والتوتر؟",
+  "without_retrieval_bertscore_f1": 0.708,
+  "with_retrieval_bertscore_f1": 0.674,
+  "n_leaked_passages_excluded": 0
+ },
+ "157": {
+  "question": "أعيش خوف زوال النعمة ووسواس تكرار الذكر والدعاء، فهل من علاج لحالتي؟",
+  "without_retrieval_bertscore_f1": 0.657,
+  "with_retrieval_bertscore_f1": 0.632,
+  "n_leaked_passages_excluded": 0
+ },
+ "158": {
+  "question": "تباطؤ دقات القلب بعد تناول البروزاك الخاص بنوبات الهلع",
+  "without_retrieval_bertscore_f1": 0.684,
+  "with_retrieval_bertscore_f1": 0.683,
+  "n_leaked_passages_excluded": 2
+ },
+ "159": {
+  "question": "كثير التخيلات وضعيف الثقة وكثير الافتتان بالنساء، فما الدواء؟",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.65,
+  "n_leaked_passages_excluded": 0
+ },
+ "160": {
+  "question": "نوبات خوف وقلق ترافقني عند الخروج والنوم!",
+  "without_retrieval_bertscore_f1": 0.66,
+  "with_retrieval_bertscore_f1": 0.67,
+  "n_leaked_passages_excluded": 4
+ },
+ "161": {
+  "question": "أريد علاجا نهائيا للاكتئاب، ساعدوني.",
+  "without_retrieval_bertscore_f1": 0.68,
+  "with_retrieval_bertscore_f1": 0.675,
+  "n_leaked_passages_excluded": 1
+ },
+ "162": {
+  "question": "أعاني من مخاوف ووساوس تجاه المرض.",
+  "without_retrieval_bertscore_f1": 0.673,
+  "with_retrieval_bertscore_f1": 0.682,
+  "n_leaked_passages_excluded": 0
+ },
+ "163": {
+  "question": "القلق والاكتئاب وآثارهما النفسية والجسدية وكيفية التخلص منهما",
+  "without_retrieval_bertscore_f1": 0.701,
+  "with_retrieval_bertscore_f1": 0.703,
+  "n_leaked_passages_excluded": 1
+ },
+ "164": {
+  "question": "هل الضعف الجنسي من سلبيات (الموتيفال)؟ وهل سيستمر معي؟",
+  "without_retrieval_bertscore_f1": 0.683,
+  "with_retrieval_bertscore_f1": 0.663,
+  "n_leaked_passages_excluded": 3
+ },
+ "165": {
+  "question": "حالات من القلق والخوف والحزن بعد الصدمة",
+  "without_retrieval_bertscore_f1": 0.677,
+  "with_retrieval_bertscore_f1": 0.648,
+  "n_leaked_passages_excluded": 0
+ },
+ "166": {
+  "question": "تغلبت على أغلب مشاكلي النفسية وأحتاج شرحا لحالتي.",
+  "without_retrieval_bertscore_f1": 0.69,
+  "with_retrieval_bertscore_f1": 0.712,
+  "n_leaked_passages_excluded": 2
+ },
+ "167": {
+  "question": "أعاني من صداع وطنين ونبض بالبطن جهة القولون",
+  "without_retrieval_bertscore_f1": 0.687,
+  "with_retrieval_bertscore_f1": 0.702,
+  "n_leaked_passages_excluded": 1
+ },
+ "168": {
+  "question": "الشعور بالخوف والرغبة في الهرب، ما هي دوافعه؟",
+  "without_retrieval_bertscore_f1": 0.682,
+  "with_retrieval_bertscore_f1": 0.668,
+  "n_leaked_passages_excluded": 2
+ },
+ "169": {
+  "question": "نوبات الهلع تنتابني خلال فترة الحجر الصحي فساعدوني",
+  "without_retrieval_bertscore_f1": 0.645,
+  "with_retrieval_bertscore_f1": 0.657,
+  "n_leaked_passages_excluded": 1
+ },
+ "170": {
+  "question": "انعدام التوازن في التعامل مع البيئة المحيطة، أرجو المساعدة.",
+  "without_retrieval_bertscore_f1": 0.664,
+  "with_retrieval_bertscore_f1": 0.676,
+  "n_leaked_passages_excluded": 0
+ },
+ "171": {
+  "question": "أصبت باكتئاب يصاحبه أرق وحالة نفسية",
+  "without_retrieval_bertscore_f1": 0.665,
+  "with_retrieval_bertscore_f1": 0.671,
+  "n_leaked_passages_excluded": 1
+ },
+ "172": {
+  "question": "هل النزيف واستخدامي موانع الحمل السبب في المخاوف والدوخة التي أتتني؟",
+  "without_retrieval_bertscore_f1": 0.69,
+  "with_retrieval_bertscore_f1": 0.667,
+  "n_leaked_passages_excluded": 1
+ },
+ "173": {
+  "question": "لدي وساوس بأني سأفصل من عملي العسكري.. كيف أتخلص منها؟",
+  "without_retrieval_bertscore_f1": 0.635,
+  "with_retrieval_bertscore_f1": 0.659,
+  "n_leaked_passages_excluded": 1
+ },
+ "174": {
+  "question": "هل يمكن الجمع بين أدوية الاضطراب الوجداني والأدوية المضادة للاكتئاب؟",
+  "without_retrieval_bertscore_f1": 0.71,
+  "with_retrieval_bertscore_f1": 0.72,
+  "n_leaked_passages_excluded": 3
+ },
+ "175": {
+  "question": "شخصيتي الانطوائية تنفر الناس من حولي فكيف أقويها وأكون اجتماعيا؟",
+  "without_retrieval_bertscore_f1": 0.69,
+  "with_retrieval_bertscore_f1": 0.685,
+  "n_leaked_passages_excluded": 1
+ },
+ "176": {
+  "question": "اكتئاب ووساوس لم تفد معها الأدوية الموصوفة!",
+  "without_retrieval_bertscore_f1": 0.669,
+  "with_retrieval_bertscore_f1": 0.667,
+  "n_leaked_passages_excluded": 0
+ },
+ "177": {
+  "question": "الشعور بالضغط الشديد في الرأس وكيفية علاج ذلك؟",
+  "without_retrieval_bertscore_f1": 0.706,
+  "with_retrieval_bertscore_f1": 0.705,
+  "n_leaked_passages_excluded": 0
+ },
+ "178": {
+  "question": "الاكتئاب رفيق درب لي... فهل يمكن علاجه؟",
+  "without_retrieval_bertscore_f1": 0.675,
+  "with_retrieval_bertscore_f1": 0.676,
+  "n_leaked_passages_excluded": 1
+ },
+ "179": {
+  "question": "الخوف والرهاب دمرا حياتي، فما العلاج المناسب لذلك؟",
+  "without_retrieval_bertscore_f1": 0.674,
+  "with_retrieval_bertscore_f1": 0.688,
+  "n_leaked_passages_excluded": 2
+ },
+ "180": {
+  "question": "أصبت بحالة هلع بعد تناولي لوجبة برجر دسمة.. ما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.65,
+  "with_retrieval_bertscore_f1": 0.661,
+  "n_leaked_passages_excluded": 4
+ },
+ "181": {
+  "question": "جرعة الريمانون المناسبة لعلاج الاكتئاب",
+  "without_retrieval_bertscore_f1": 0.668,
+  "with_retrieval_bertscore_f1": 0.675,
+  "n_leaked_passages_excluded": 4
+ },
+ "182": {
+  "question": "هل هناك فرق بين الأنافرانيل والبروزاك؟ وأيهما أفضل؟",
+  "without_retrieval_bertscore_f1": 0.673,
+  "with_retrieval_bertscore_f1": 0.704,
+  "n_leaked_passages_excluded": 1
+ },
+ "183": {
+  "question": "كل شيء يحدث أمامي أفسره باقتراب الأجل، فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.666,
+  "with_retrieval_bertscore_f1": 0.7,
+  "n_leaked_passages_excluded": 1
+ },
+ "184": {
+  "question": "الوسواس القهري حول حقوق الناس أبعدني عنهم، فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.667,
+  "with_retrieval_bertscore_f1": 0.662,
+  "n_leaked_passages_excluded": 1
+ },
+ "185": {
+  "question": "أعاني من الإحراج والقلق الشديد والارتباك عند لقاء الأقارب",
+  "without_retrieval_bertscore_f1": 0.676,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 1
+ },
+ "186": {
+  "question": "لدي ضعف في التركيز وتشتت.. فما العلاج؟",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.708,
+  "n_leaked_passages_excluded": 2
+ },
+ "187": {
+  "question": "بسبب مشاكلي النفسية قررت الانتحار",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 0
+ },
+ "188": {
+  "question": "هل نقص فيتامين (د) له علاقة بأعراضي هذه؟",
+  "without_retrieval_bertscore_f1": 0.626,
+  "with_retrieval_bertscore_f1": 0.633,
+  "n_leaked_passages_excluded": 3
+ },
+ "189": {
+  "question": "لم أعد أستمتع بطعم النوم والحياة والعبادة، مدوا لي يد العون.",
+  "without_retrieval_bertscore_f1": 0.67,
+  "with_retrieval_bertscore_f1": 0.69,
+  "n_leaked_passages_excluded": 0
+ },
+ "190": {
+  "question": "هموم وقلق وتشاؤم ووساوس.. هذه معاناتي فمدوا لي يد العون",
+  "without_retrieval_bertscore_f1": 0.665,
+  "with_retrieval_bertscore_f1": 0.672,
+  "n_leaked_passages_excluded": 4
+ },
+ "191": {
+  "question": "وسواس الموت يلاحقني حتى في الأحاديث العادية، ساعدوني للتغلب عليه.",
+  "without_retrieval_bertscore_f1": 0.667,
+  "with_retrieval_bertscore_f1": 0.686,
+  "n_leaked_passages_excluded": 3
+ },
+ "192": {
+  "question": "أعاني من آلام الصدر وضيق في التنفس، فهل أنا مصاب بمرض رئوي؟",
+  "without_retrieval_bertscore_f1": 0.659,
+  "with_retrieval_bertscore_f1": 0.671,
+  "n_leaked_passages_excluded": 1
+ },
+ "193": {
+  "question": "لدي رهاب من القيء وأكل المطاعم.. أفيدوني",
+  "without_retrieval_bertscore_f1": 0.692,
+  "with_retrieval_bertscore_f1": 0.689,
+  "n_leaked_passages_excluded": 1
+ },
+ "194": {
+  "question": "تصدر مني حركات غير طبيعية بعد استعمالي علاج الاضطراب الوجداني!",
+  "without_retrieval_bertscore_f1": 0.649,
+  "with_retrieval_bertscore_f1": 0.664,
+  "n_leaked_passages_excluded": 1
+ },
+ "195": {
+  "question": "الأعراض الجانبية لعقار (السبراليكس) ومتلازمة (السيروتونين)",
+  "without_retrieval_bertscore_f1": 0.669,
+  "with_retrieval_bertscore_f1": 0.659,
+  "n_leaked_passages_excluded": 2
+ },
+ "196": {
+  "question": "أعاني من الاضطراب النفسي والعصبي، أفيدوني.",
+  "without_retrieval_bertscore_f1": 0.686,
+  "with_retrieval_bertscore_f1": 0.659,
+  "n_leaked_passages_excluded": 0
+ },
+ "197": {
+  "question": "أتحدث مع نفسي بصوت مسموع.. هل هذا طبيعي؟",
+  "without_retrieval_bertscore_f1": 0.678,
+  "with_retrieval_bertscore_f1": 0.647,
+  "n_leaked_passages_excluded": 2
+ },
+ "198": {
+  "question": "شعور غريب وخوف من التغيير، فكيف أتخلص من هذه الحالة؟",
+  "without_retrieval_bertscore_f1": 0.649,
+  "with_retrieval_bertscore_f1": 0.65,
+  "n_leaked_passages_excluded": 2
+ },
+ "199": {
+  "question": "الخوف من الأماكن المغلقة المصحوب بالصراخ أثناء الليل لدى الأطفال وكيفية علاجه",
+  "without_retrieval_bertscore_f1": 0.7,
+  "with_retrieval_bertscore_f1": 0.68,
+  "n_leaked_passages_excluded": 2
+ },
+ "200": {
+  "question": "معاناتي من وسواس الإصابة بالأمراض دمرت حياتي، فما العلاج؟",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.69,
+  "n_leaked_passages_excluded": 2
+ },
+ "201": {
+  "question": "أتخيل مصائب تقع لي وكأنها حقيقة",
+  "without_retrieval_bertscore_f1": 0.664,
+  "with_retrieval_bertscore_f1": 0.673,
+  "n_leaked_passages_excluded": 1
+ },
+ "202": {
+  "question": "كيف يمكنني التخلص من وسواس مزعج غير منطقي؟",
+  "without_retrieval_bertscore_f1": 0.679,
+  "with_retrieval_bertscore_f1": 0.698,
+  "n_leaked_passages_excluded": 0
+ },
+ "203": {
+  "question": "لماذا يصاب الإنسان بالأمراض النفسية؟",
+  "without_retrieval_bertscore_f1": 0.656,
+  "with_retrieval_bertscore_f1": 0.68,
+  "n_leaked_passages_excluded": 1
+ },
+ "204": {
+  "question": "بسبب موقف أصبت بالرهاب الاجتماعي، فكيف أتخلص منه؟",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.68,
+  "n_leaked_passages_excluded": 1
+ },
+ "205": {
+  "question": "الخوف والهلع... كيف يمكنني التخلص منه؟",
+  "without_retrieval_bertscore_f1": 0.656,
+  "with_retrieval_bertscore_f1": 0.634,
+  "n_leaked_passages_excluded": 1
+ },
+ "206": {
+  "question": "لا أعلم ما بي وحالي متقلب دوماً، فهل ما أعاني منه أعراض نفسية؟",
+  "without_retrieval_bertscore_f1": 0.688,
+  "with_retrieval_bertscore_f1": 0.704,
+  "n_leaked_passages_excluded": 2
+ },
+ "207": {
+  "question": "هل الرهاب يسبب كل هذه الأعراض؟",
+  "without_retrieval_bertscore_f1": 0.664,
+  "with_retrieval_bertscore_f1": 0.656,
+  "n_leaked_passages_excluded": 1
+ },
+ "208": {
+  "question": "الخوف والقلق من كورونا حرمني النوم.",
+  "without_retrieval_bertscore_f1": 0.687,
+  "with_retrieval_bertscore_f1": 0.701,
+  "n_leaked_passages_excluded": 2
+ },
+ "209": {
+  "question": "الخوف من الصلاة في الصفوف الأولى وكيف يمكن علاجه؟",
+  "without_retrieval_bertscore_f1": 0.694,
+  "with_retrieval_bertscore_f1": 0.683,
+  "n_leaked_passages_excluded": 2
+ },
+ "210": {
+  "question": "لماذا رجع الاكتئاب بعد سنة من علاج صحيح؟",
+  "without_retrieval_bertscore_f1": 0.677,
+  "with_retrieval_bertscore_f1": 0.691,
+  "n_leaked_passages_excluded": 1
+ },
+ "211": {
+  "question": "وساوس العين والحسد والأفكار السلبية تلاحقني.. ساعدوني",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.71,
+  "n_leaked_passages_excluded": 4
+ },
+ "212": {
+  "question": "مستقبلي من وجهة نظري مبهم وليس له ملامح، فما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.694,
+  "with_retrieval_bertscore_f1": 0.695,
+  "n_leaked_passages_excluded": 4
+ },
+ "213": {
+  "question": "أعاني من اكتئاب وقلق ورهاب اجتماعي، ما العلاج؟",
+  "without_retrieval_bertscore_f1": 0.679,
+  "with_retrieval_bertscore_f1": 0.662,
+  "n_leaked_passages_excluded": 1
+ },
+ "214": {
+  "question": "أعاني من وسواس الموت، انقذوني منه.",
+  "without_retrieval_bertscore_f1": 0.697,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 1
+ },
+ "215": {
+  "question": "أعاني من الخجل والهروب من التجمعات، فما العلاج؟",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 1
+ },
+ "216": {
+  "question": "زوجتي تنفر من نصحي لها وهذا ما يجعلني أفكر بطلاقها.",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.678,
+  "n_leaked_passages_excluded": 2
+ },
+ "217": {
+  "question": "لدي اضطراب عاطفي وقلق ووساوس مما سببت لي الأرق",
+  "without_retrieval_bertscore_f1": 0.705,
+  "with_retrieval_bertscore_f1": 0.688,
+  "n_leaked_passages_excluded": 3
+ },
+ "218": {
+  "question": "الخوف المستمر من الموت نتيجة إصابة سابقة بلدغة عقرب",
+  "without_retrieval_bertscore_f1": 0.695,
+  "with_retrieval_bertscore_f1": 0.697,
+  "n_leaked_passages_excluded": 0
+ },
+ "219": {
+  "question": "لدي حالة خوف شديدة في الليل وخصوصاً عندما أكون وحدي",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.696,
+  "n_leaked_passages_excluded": 4
+ },
+ "220": {
+  "question": "فقدت ثقتي في نفسي وأعاني من الخوف والشك!",
+  "without_retrieval_bertscore_f1": 0.716,
+  "with_retrieval_bertscore_f1": 0.693,
+  "n_leaked_passages_excluded": 0
+ },
+ "221": {
+  "question": "كيف أتخلص من شعور الكآبة والحزن المستمرين؟",
+  "without_retrieval_bertscore_f1": 0.669,
+  "with_retrieval_bertscore_f1": 0.66,
+  "n_leaked_passages_excluded": 1
+ },
+ "222": {
+  "question": "أعاني من إحساس بدنو أجلي وخوف من الموت.",
+  "without_retrieval_bertscore_f1": 0.653,
+  "with_retrieval_bertscore_f1": 0.662,
+  "n_leaked_passages_excluded": 0
+ },
+ "223": {
+  "question": "أعاني من اضطراب وقلق واكتئاب وتغرب عن الذات",
+  "without_retrieval_bertscore_f1": 0.695,
+  "with_retrieval_bertscore_f1": 0.703,
+  "n_leaked_passages_excluded": 3
+ },
+ "224": {
+  "question": "حالات الرهاب الاجتماعي المصحوبة بالتصورات السلبية عن الذات وكيفية علاجها",
+  "without_retrieval_bertscore_f1": 0.684,
+  "with_retrieval_bertscore_f1": 0.702,
+  "n_leaked_passages_excluded": 0
+ },
+ "225": {
+  "question": "لم أعد أكترث لما حولي وأحس بثقل رأسي.. أفيدوني",
+  "without_retrieval_bertscore_f1": 0.666,
+  "with_retrieval_bertscore_f1": 0.688,
+  "n_leaked_passages_excluded": 0
+ },
+ "226": {
+  "question": "أعاني من آلام بالصدر والكتف مع ضيق النفس والصداع وتحاليلي سليمة",
+  "without_retrieval_bertscore_f1": 0.709,
+  "with_retrieval_bertscore_f1": 0.72,
+  "n_leaked_passages_excluded": 6
+ },
+ "227": {
+  "question": "حالات الاكتئاب والوساوس القهرية وتأثيراتها العضوية",
+  "without_retrieval_bertscore_f1": 0.682,
+  "with_retrieval_bertscore_f1": 0.695,
+  "n_leaked_passages_excluded": 2
+ },
+ "228": {
+  "question": "فقدان الشهية وضيق الصدر الناتج عن القلق من تذكر الموت",
+  "without_retrieval_bertscore_f1": 0.673,
+  "with_retrieval_bertscore_f1": 0.68,
+  "n_leaked_passages_excluded": 1
+ },
+ "229": {
+  "question": "تصيبني حالة من الفزع عند النوم ما علاجها؟",
+  "without_retrieval_bertscore_f1": 0.683,
+  "with_retrieval_bertscore_f1": 0.689,
+  "n_leaked_passages_excluded": 3
+ },
+ "230": {
+  "question": "فقدت الثقة في نفسي وأصبحت عيني تؤلمني بسبب مراقبة الآخرين!!",
+  "without_retrieval_bertscore_f1": 0.675,
+  "with_retrieval_bertscore_f1": 0.702,
+  "n_leaked_passages_excluded": 0
+ },
+ "231": {
+  "question": "أخاف من الموت والأمراض، فهل من نصيحة؟",
+  "without_retrieval_bertscore_f1": 0.699,
+  "with_retrieval_bertscore_f1": 0.7,
+  "n_leaked_passages_excluded": 2
+ },
+ "232": {
+  "question": "أعاني من اكتئاب شديد ونظرة تشاؤمية لكل شيء.. ما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.687,
+  "with_retrieval_bertscore_f1": 0.688,
+  "n_leaked_passages_excluded": 0
+ },
+ "233": {
+  "question": "التوقف أثناء الكلام بسبب عدم استطاعة نطق الكلمة",
+  "without_retrieval_bertscore_f1": 0.653,
+  "with_retrieval_bertscore_f1": 0.669,
+  "n_leaked_passages_excluded": 0
+ },
+ "234": {
+  "question": "أشكو من صداع شديد ينتابني عندما أحزن.. هل هذا اكتئاب؟",
+  "without_retrieval_bertscore_f1": 0.702,
+  "with_retrieval_bertscore_f1": 0.669,
+  "n_leaked_passages_excluded": 2
+ },
+ "235": {
+  "question": "الوسواس والقلق أثر على دراستي للطب وأفقدني التركيز والقدرة على الاستمرار",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.651,
+  "n_leaked_passages_excluded": 1
+ },
+ "236": {
+  "question": "التفكير الزائد في طبيعة الوقت والحياة أرهقني، أفيدوني بنصحكم.",
+  "without_retrieval_bertscore_f1": 0.665,
+  "with_retrieval_bertscore_f1": 0.672,
+  "n_leaked_passages_excluded": 0
+ },
+ "237": {
+  "question": "ينتقدونني بأنني لست اجتماعية.. فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.666,
+  "with_retrieval_bertscore_f1": 0.66,
+  "n_leaked_passages_excluded": 2
+ },
+ "238": {
+  "question": "كيف أتخلص من الرهاب والقلق وسوء المزاج وضعف الشهية؟",
+  "without_retrieval_bertscore_f1": 0.672,
+  "with_retrieval_bertscore_f1": 0.677,
+  "n_leaked_passages_excluded": 1
+ },
+ "239": {
+  "question": "لدي اكتئاب وقلق واضطراب في النوم والمزاج، ما الحل؟",
+  "without_retrieval_bertscore_f1": 0.694,
+  "with_retrieval_bertscore_f1": 0.673,
+  "n_leaked_passages_excluded": 1
+ },
+ "240": {
+  "question": "تناولت كثيرا من مشروب الطاقة فأصبت بهلع أثر علي، فما تشخيص حالتي؟",
+  "without_retrieval_bertscore_f1": 0.679,
+  "with_retrieval_bertscore_f1": 0.683,
+  "n_leaked_passages_excluded": 1
+ },
+ "241": {
+  "question": "عصاب ما بعد الكوارث وكيفية علاجه",
+  "without_retrieval_bertscore_f1": 0.641,
+  "with_retrieval_bertscore_f1": 0.675,
+  "n_leaked_passages_excluded": 2
+ },
+ "242": {
+  "question": "أصاب بضيق في النفس وقلق عند النهوض من النوم",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.658,
+  "n_leaked_passages_excluded": 3
+ },
+ "243": {
+  "question": "اضطرابات النوم الناتجة عن حالات القلق والاكتئاب، وكيفية التغلب عليها؟",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.706,
+  "n_leaked_passages_excluded": 1
+ },
+ "244": {
+  "question": "علاقة التوتر النفسي بالانقباض العضلي",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.715,
+  "n_leaked_passages_excluded": 1
+ },
+ "245": {
+  "question": "ضعف في التركيز وعدم رغبة في الطعام مع رغبة في التبول كثيراً",
+  "without_retrieval_bertscore_f1": 0.675,
+  "with_retrieval_bertscore_f1": 0.691,
+  "n_leaked_passages_excluded": 1
+ },
+ "246": {
+  "question": "أعاني من نوبات هلع وخوف من الموت، ما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.702,
+  "with_retrieval_bertscore_f1": 0.678,
+  "n_leaked_passages_excluded": 1
+ },
+ "247": {
+  "question": "أشعر أنني لست مندمجا في الحياة اليومية، أرجو الإرشاد والتوجيه",
+  "without_retrieval_bertscore_f1": 0.684,
+  "with_retrieval_bertscore_f1": 0.704,
+  "n_leaked_passages_excluded": 0
+ },
+ "248": {
+  "question": "أتلعثم وأرتجف عندما ألتقي بزميلاتي وأستاذاتي، فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.663,
+  "with_retrieval_bertscore_f1": 0.648,
+  "n_leaked_passages_excluded": 1
+ },
+ "249": {
+  "question": "التأخر في المقدرات المعرفية وأثرها في تكوين الشخصية الانعزالية",
+  "without_retrieval_bertscore_f1": 0.692,
+  "with_retrieval_bertscore_f1": 0.663,
+  "n_leaked_passages_excluded": 2
+ },
+ "250": {
+  "question": "أعاني من خوف وشكوك لامبرر لها رغم أن حياتي تسير بشكل جيد",
+  "without_retrieval_bertscore_f1": 0.69,
+  "with_retrieval_bertscore_f1": 0.686,
+  "n_leaked_passages_excluded": 0
+ },
+ "251": {
+  "question": "كيف أتخلص من الغضب المصحوب بالقلق والهستيريا والانطوائية؟",
+  "without_retrieval_bertscore_f1": 0.673,
+  "with_retrieval_bertscore_f1": 0.647,
+  "n_leaked_passages_excluded": 3
+ },
+ "252": {
+  "question": "أعاني من القلق العام وأتناول (دولكسيتين)، هل أستمر عليه أم أوقفه؟",
+  "without_retrieval_bertscore_f1": 0.709,
+  "with_retrieval_bertscore_f1": 0.709,
+  "n_leaked_passages_excluded": 2
+ },
+ "253": {
+  "question": "لدي اضطرابات في البطن ونوبات هلع وخوف، فما تشخيصكم والعلاج؟",
+  "without_retrieval_bertscore_f1": 0.683,
+  "with_retrieval_bertscore_f1": 0.681,
+  "n_leaked_passages_excluded": 2
+ },
+ "254": {
+  "question": "مصاب باضطراب ثنائي القطب ومؤخرا ظهر علي مرض جديد!",
+  "without_retrieval_bertscore_f1": 0.672,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 1
+ },
+ "255": {
+  "question": "هل يمكن أن أعتمد على العلاج السلوكي دون الدوائي؟",
+  "without_retrieval_bertscore_f1": 0.714,
+  "with_retrieval_bertscore_f1": 0.65,
+  "n_leaked_passages_excluded": 0
+ },
+ "256": {
+  "question": "ما العلاج المناسب للرهاب الاجتماعي؟",
+  "without_retrieval_bertscore_f1": 0.68,
+  "with_retrieval_bertscore_f1": 0.676,
+  "n_leaked_passages_excluded": 0
+ },
+ "257": {
+  "question": "هل ثمة علاقة بين الأعراض النفسية والأمراض الجسدية؟",
+  "without_retrieval_bertscore_f1": 0.635,
+  "with_retrieval_bertscore_f1": 0.653,
+  "n_leaked_passages_excluded": 1
+ },
+ "258": {
+  "question": "أعاني من القلق والخوف من المشاجرات قبل أن تحدث",
+  "without_retrieval_bertscore_f1": 0.687,
+  "with_retrieval_bertscore_f1": 0.67,
+  "n_leaked_passages_excluded": 2
+ },
+ "259": {
+  "question": "الاكتئاب النفسي بعد الولادة .. نظرة طبية لنسبة الإصابة به وأسبابها",
+  "without_retrieval_bertscore_f1": 0.694,
+  "with_retrieval_bertscore_f1": 0.68,
+  "n_leaked_passages_excluded": 1
+ },
+ "260": {
+  "question": "أنزعج من الأصوات في محيطي، ما العلاج؟",
+  "without_retrieval_bertscore_f1": 0.659,
+  "with_retrieval_bertscore_f1": 0.668,
+  "n_leaked_passages_excluded": 1
+ },
+ "261": {
+  "question": "كيف أتمكن من الإلقاء ومواجهة الجمهور بثقة؟",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.691,
+  "n_leaked_passages_excluded": 4
+ },
+ "262": {
+  "question": "علاج الخوف من الرجال الناتج عن موقف معين",
+  "without_retrieval_bertscore_f1": 0.679,
+  "with_retrieval_bertscore_f1": 0.657,
+  "n_leaked_passages_excluded": 0
+ },
+ "263": {
+  "question": "أعاني من نوبات القلق والهلع، وأشعر أنني لست أنا، ما تشخيصكم لحالتي؟",
+  "without_retrieval_bertscore_f1": 0.674,
+  "with_retrieval_bertscore_f1": 0.686,
+  "n_leaked_passages_excluded": 2
+ },
+ "264": {
+  "question": "تنتابني حالات من الهلع والقلق وتفكير سلبي طوال الوقت، فساعدوني.",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.711,
+  "n_leaked_passages_excluded": 2
+ },
+ "265": {
+  "question": "أعاني من بطء في حركة الأمعاء وارتجاع المريء، فما العلاج المناسب؟",
+  "without_retrieval_bertscore_f1": 0.656,
+  "with_retrieval_bertscore_f1": 0.695,
+  "n_leaked_passages_excluded": 2
+ },
+ "266": {
+  "question": "وجهي يحمر وضربات قلبي تزيد عند أي موقف..",
+  "without_retrieval_bertscore_f1": 0.688,
+  "with_retrieval_bertscore_f1": 0.704,
+  "n_leaked_passages_excluded": 2
+ },
+ "267": {
+  "question": "ألم في صدري وظهري.. هل أشكو من مرض بالقلب؟",
+  "without_retrieval_bertscore_f1": 0.68,
+  "with_retrieval_bertscore_f1": 0.685,
+  "n_leaked_passages_excluded": 4
+ },
+ "268": {
+  "question": "كثيرا ما أحلم بأني أتبول على نفسي، فكيف أفرق بين البول والعرق؟",
+  "without_retrieval_bertscore_f1": 0.658,
+  "with_retrieval_bertscore_f1": 0.676,
+  "n_leaked_passages_excluded": 1
+ },
+ "269": {
+  "question": "أصبت بوساوس جنسية سيئة بعد مشاهدتي لمقاطع خليعة.. أريد علاجًا",
+  "without_retrieval_bertscore_f1": 0.689,
+  "with_retrieval_bertscore_f1": 0.707,
+  "n_leaked_passages_excluded": 2
+ },
+ "270": {
+  "question": "أعاني من آلام تمتد من تحت الإبط إلى الذراع الأيسر، فما سبب هذه الآلام؟",
+  "without_retrieval_bertscore_f1": 0.662,
+  "with_retrieval_bertscore_f1": 0.65,
+  "n_leaked_passages_excluded": 2
+ },
+ "271": {
+  "question": "أعاني من وسواس قهري وأفكار مخيفة حول الإنسان والحياة",
+  "without_retrieval_bertscore_f1": 0.716,
+  "with_retrieval_bertscore_f1": 0.722,
+  "n_leaked_passages_excluded": 2
+ },
+ "272": {
+  "question": "كيف أتناول الزيروكسات لعلاج وسواس الطهارة والصلاة؟",
+  "without_retrieval_bertscore_f1": 0.641,
+  "with_retrieval_bertscore_f1": 0.644,
+  "n_leaked_passages_excluded": 3
+ },
+ "273": {
+  "question": "توتر شديد وعدم قدرة على الاسترخاء!",
+  "without_retrieval_bertscore_f1": 0.692,
+  "with_retrieval_bertscore_f1": 0.697,
+  "n_leaked_passages_excluded": 0
+ },
+ "274": {
+  "question": "ما علاج اضطرابات النوم الشديدة؟",
+  "without_retrieval_bertscore_f1": 0.696,
+  "with_retrieval_bertscore_f1": 0.728,
+  "n_leaked_passages_excluded": 1
+ },
+ "275": {
+  "question": "ضيق النفس وآلام الصدر الناتجة عن القلق النفسي وكيفية التخلص منها",
+  "without_retrieval_bertscore_f1": 0.649,
+  "with_retrieval_bertscore_f1": 0.65,
+  "n_leaked_passages_excluded": 1
+ },
+ "276": {
+  "question": "أحس بالإحراج كثيرا ولا أستطيع مواجهة الناس، فهل من حل؟",
+  "without_retrieval_bertscore_f1": 0.706,
+  "with_retrieval_bertscore_f1": 0.683,
+  "n_leaked_passages_excluded": 4
+ },
+ "277": {
+  "question": "أشعر باكتئاب شديد بسبب فقدي للحياة الاجتماعية",
+  "without_retrieval_bertscore_f1": 0.715,
+  "with_retrieval_bertscore_f1": 0.715,
+  "n_leaked_passages_excluded": 1
+ },
+ "278": {
+  "question": "خيالي واسع، وأشعر عند التوتر بضربات قلب سريعة.. أريد علاجًا طبيعيًا",
+  "without_retrieval_bertscore_f1": 0.681,
+  "with_retrieval_bertscore_f1": 0.659,
+  "n_leaked_passages_excluded": 0
+ },
+ "279": {
+  "question": "الوساوس تسيطر على عقلي وشخصيتي فكيف أتخلص منها؟",
+  "without_retrieval_bertscore_f1": 0.705,
+  "with_retrieval_bertscore_f1": 0.72,
+  "n_leaked_passages_excluded": 2
+ },
+ "280": {
+  "question": "تنتابني أعراض قلق وخوف قلبت حياتي، فهل أنا مصابة بمرض نفسي؟",
+  "without_retrieval_bertscore_f1": 0.683,
+  "with_retrieval_bertscore_f1": 0.664,
+  "n_leaked_passages_excluded": 1
+ },
+ "281": {
+  "question": "وخز وحرقان في الأطراف، فهل الحالة النفسية هي السبب؟",
+  "without_retrieval_bertscore_f1": 0.695,
+  "with_retrieval_bertscore_f1": 0.707,
+  "n_leaked_passages_excluded": 2
+ },
+ "282": {
+  "question": "أعجز عن النطق والكلام بالشكل الصحيح، ما نصيحتكم؟",
+  "without_retrieval_bertscore_f1": 0.697,
+  "with_retrieval_bertscore_f1": 0.675,
+  "n_leaked_passages_excluded": 1
+ },
+ "283": {
+  "question": "أشكو من مرض تبدد الشخصية واختلال الأنية ولم أستفد من العلاج!",
+  "without_retrieval_bertscore_f1": 0.701,
+  "with_retrieval_bertscore_f1": 0.705,
+  "n_leaked_passages_excluded": 0
+ },
+ "284": {
+  "question": "لا أشعر بطعم الحياة بعد وفاة جدتي",
+  "without_retrieval_bertscore_f1": 0.701,
+  "with_retrieval_bertscore_f1": 0.705,
+  "n_leaked_passages_excluded": 2
+ },
+ "285": {
+  "question": "كيف أتخلص من الأفكار السلبية والتشاؤم والخوف؟",
+  "without_retrieval_bertscore_f1": 0.691,
+  "with_retrieval_bertscore_f1": 0.685,
+  "n_leaked_passages_excluded": 4
+ },
+ "286": {
+  "question": "أصبت بأعراض الاكتئاب بعد كورونا",
+  "without_retrieval_bertscore_f1": 0.668,
+  "with_retrieval_bertscore_f1": 0.682,
+  "n_leaked_passages_excluded": 2
+ },
+ "287": {
+  "question": "أختي مريضة نفسياً هل نستطيع أن نعطيها مانع حمل دون علم زوجها؟",
+  "without_retrieval_bertscore_f1": 0.689,
+  "with_retrieval_bertscore_f1": 0.664,
+  "n_leaked_passages_excluded": 1
+ },
+ "288": {
+  "question": "وساوس قهرية وأفكار بالقتل وعدم الرغبة بالحياة",
+  "without_retrieval_bertscore_f1": 0.679,
+  "with_retrieval_bertscore_f1": 0.694,
+  "n_leaked_passages_excluded": 1
+ },
+ "289": {
+  "question": "نوبات الضيق واللامبالاة والنسيان تسببت في تدني مستواي الدراسي",
+  "without_retrieval_bertscore_f1": 0.697,
+  "with_retrieval_bertscore_f1": 0.716,
+  "n_leaked_passages_excluded": 1
+ },
+ "290": {
+  "question": "أحس بآلام وأعراض مختلفة رغم سلامة الفحوصات، ما المشكلة؟",
+  "without_retrieval_bertscore_f1": 0.684,
+  "with_retrieval_bertscore_f1": 0.677,
+  "n_leaked_passages_excluded": 1
+ },
+ "291": {
+  "question": "تعرضت لنوبة هلع وتذكرت الموت وأصابتني مخاوف بالغة",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.689,
+  "n_leaked_passages_excluded": 1
+ },
+ "292": {
+  "question": "أفتقد الشعور بالأحاسيس، وأخشى على مستقبلي!",
+  "without_retrieval_bertscore_f1": 0.693,
+  "with_retrieval_bertscore_f1": 0.71,
+  "n_leaked_passages_excluded": 0
+ },
+ "293": {
+  "question": "الخوف من الزواج لمرض عضوي طارئ",
+  "without_retrieval_bertscore_f1": 0.653,
+  "with_retrieval_bertscore_f1": 0.687,
+  "n_leaked_passages_excluded": 0
+ },
+ "294": {
+  "question": "أخشى الرهبة والارتباك من مقابلة العمل، فما الحل؟",
+  "without_retrieval_bertscore_f1": 0.682,
+  "with_retrieval_bertscore_f1": 0.697,
+  "n_leaked_passages_excluded": 1
+ },
+ "295": {
+  "question": "أعراض الاكتئاب النفسي وعلاجه",
+  "without_retrieval_bertscore_f1": 0.689,
+  "with_retrieval_bertscore_f1": 0.704,
+  "n_leaked_passages_excluded": 2
+ },
+ "296": {
+  "question": "هل من نصائح تزيل عني الاكتئاب والحزن؟",
+  "without_retrieval_bertscore_f1": 0.668,
+  "with_retrieval_bertscore_f1": 0.68,
+  "n_leaked_passages_excluded": 1
+ },
+ "297": {
+  "question": "هل أداوم على 75 مج من الأنفرانيل؟",
+  "without_retrieval_bertscore_f1": 0.677,
+  "with_retrieval_bertscore_f1": 0.637,
+  "n_leaked_passages_excluded": 2
+ },
+ "298": {
+  "question": "أعاني من أحاسيس غريبة وتشتت الأفكار ولا أعرف السبب، ساعدوني.",
+  "without_retrieval_bertscore_f1": 0.685,
+  "with_retrieval_bertscore_f1": 0.705,
+  "n_leaked_passages_excluded": 1
+ },
+ "299": {
+  "question": "عندي كتمة لا أعلم سببها سببت لي خوفًا وقلقًا .. ما علاجها؟",
+  "without_retrieval_bertscore_f1": 0.702,
+  "with_retrieval_bertscore_f1": 0.673,
+  "n_leaked_passages_excluded": 1
+ },
+ "300": {
+  "question": "هل الآلام التي أشعر بها بسبب وساوس أم بسبب القولون؟",
+  "without_retrieval_bertscore_f1": 0.658,
+  "with_retrieval_bertscore_f1": 0.679,
+  "n_leaked_passages_excluded": 2
+ }
+}
